@@ -13,8 +13,6 @@ __pycache__/
 env/
 venv/
 .venv/
-backend/
-run.bat
 
 # OS and Editor files
 .DS_Store
