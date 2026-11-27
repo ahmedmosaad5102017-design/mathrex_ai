@@ -137,7 +137,7 @@
                         type="text"
                         id="solverInput"
                         class="panel-input solver-expr-input"
-                        placeholder="x^2 - 5x + 6 = 0  أو  س^٢ - ٤ = ٠  أو  sin(x)/x"
+                        placeholder="2x + 5y = 10  أو  x^2 - 5x + 6 = 0  أو  س^٢ - ٤ = ٠"
                         autocomplete="off"
                     >
                     <select id="solverOperation" class="math-select" aria-label="نوع العملية الرياضية">
@@ -153,6 +153,7 @@
                 </div>
 
                 <div class="example-chips" aria-label="أمثلة سريعة">
+                    <button type="button" class="chip-btn" data-expr="2x + 5y = 10" data-op="solve" data-plot="true">2x + 5y = 10</button>
                     <button type="button" class="chip-btn" data-expr="x^2 - 5x + 6 = 0" data-op="solve" data-plot="true">x^2 - 5x + 6 = 0</button>
                     <button type="button" class="chip-btn" data-expr="sin(x)/x" data-op="limit" data-plot="true">sin(x)/x</button>
                     <button type="button" class="chip-btn" data-expr="x^3 - 3x" data-op="derivative" data-plot="true">diff(x^3 - 3x)</button>
@@ -185,6 +186,6 @@
     <footer class="app-footer">dev <span>Omar Elbili</span></footer>
 </main>
 
-<script src="assets/app.js?v=2.1"></script>
+<script src="assets/app.js?v=2.2"></script>
 </body>
 </html>

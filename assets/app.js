@@ -1037,8 +1037,27 @@ function showSolverError(msg) {
     }
 }
 
+function normalizeSolverInputCase() {
+    if (!solverInput) return;
+    const val = solverInput.value;
+    const lowered = val.toLowerCase();
+    if (val !== lowered) {
+        const start = solverInput.selectionStart;
+        const end = solverInput.selectionEnd;
+        solverInput.value = lowered;
+        if (start !== null && end !== null) {
+            solverInput.setSelectionRange(start, end);
+        }
+    }
+}
+
+if (solverInput) {
+    solverInput.addEventListener("input", normalizeSolverInputCase);
+}
+
 async function handleSolve() {
-    const expr = solverInput.value.trim();
+    normalizeSolverInputCase();
+    const expr = solverInput.value.trim().toLowerCase();
     if (!expr) {
         showSolverError("اكتب معادلة أو عبارة رياضية الأول (مثال: x^2 - 5x + 6 = 0)");
         return;
@@ -1188,9 +1207,10 @@ async function handleAskExplain(expr, solveData) {
 }
 
 async function handlePlot() {
-    const expr = solverInput.value.trim();
+    normalizeSolverInputCase();
+    const expr = solverInput.value.trim().toLowerCase();
     if (!expr) {
-        showSolverError("اكتب دالة عشان نرسمها (مثال: x^2 - 5x + 6 أو sin(x)/x)");
+        showSolverError("اكتب دالة أو معادلة في متغيرين عشان نرسمها (مثال: 2x + 5y = 10 أو x^2 - 5x + 6)");
         return;
     }
     const xMin = parseFloat(plotXMin.value);
@@ -1242,7 +1262,10 @@ async function handlePlot() {
                 <span class="badge-pill gold">تقاطع الصادات (y-intercept): <span dir="ltr">${escapeHtml(yIntText)}</span></span>
             </div>
         `;
-        renderLatexInto(document.getElementById("plotFormulaKatex"), `f(x) = ${data.latex || expr}`, `f(x) = ${expr}`, false);
+        const plotLatexRaw = data.latex || expr;
+        const plotFormulaLatex = plotLatexRaw.includes("=") ? plotLatexRaw : `f(x) = ${plotLatexRaw}`;
+        const plotFormulaFallback = plotLatexRaw.includes("=") ? expr : `f(x) = ${expr}`;
+        renderLatexInto(document.getElementById("plotFormulaKatex"), plotFormulaLatex, plotFormulaFallback, false);
     } catch (err) {
         solverPlotCard.style.display = "none";
         showSolverError(

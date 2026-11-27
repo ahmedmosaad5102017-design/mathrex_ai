@@ -21,6 +21,7 @@ import numpy as np
 import sympy as sp
 from matplotlib.backends.backend_agg import FigureCanvasAgg
 from matplotlib.figure import Figure
+from matplotlib.lines import Line2D
 from sympy.parsing.sympy_parser import (
     convert_xor,
     implicit_multiplication_application,
@@ -109,6 +110,7 @@ _SAFE_LOCAL_DICT: dict[str, Any] = {
     "ceiling": sp.ceiling,
     "ceil": sp.ceiling,
     "Mod": sp.Mod,
+    "mod": sp.Mod,
     "gcd": sp.gcd,
     "lcm": sp.lcm,
     # Constants
@@ -213,22 +215,23 @@ SUPPORTED_OPERATIONS: frozenset[str] = frozenset(
 
 
 def normalize_variable(variable: str) -> str:
-    """Normalize a variable name (including Arabic س/ص/ع/ن) to a safe ASCII symbol."""
+    """Normalize a variable name (including Arabic س/ص/ع/ن) to a safe lowercase ASCII symbol."""
     if not isinstance(variable, str):
         return "x"
     cleaned = variable.strip()
     arabic_var_map = {"س": "x", "ص": "y", "ع": "z", "ن": "n", "θ": "theta"}
     if cleaned in arabic_var_map:
         cleaned = arabic_var_map[cleaned]
-    if not re.fullmatch(r"[a-zA-Z][a-zA-Z0-9]{0,15}", cleaned):
+    cleaned = cleaned.lower()
+    if not re.fullmatch(r"[a-z][a-z0-9]{0,15}", cleaned):
         raise ValueError(f"Invalid variable name: {variable!r}")
-    if cleaned.lower() in _FORBIDDEN_TOKENS:
+    if cleaned in _FORBIDDEN_TOKENS:
         raise ValueError(f"Disallowed variable name: {variable!r}")
     return cleaned
 
 
 def normalize_expression(expression: str) -> str:
-    """Normalize Arabic numerals, Arabic variables/functions, and Unicode operators."""
+    """Normalize Arabic numerals, Arabic variables/functions, uppercase letters, and Unicode operators."""
     if not isinstance(expression, str):
         raise ValueError("Expression must be a string.")
 
@@ -239,6 +242,9 @@ def normalize_expression(expression: str) -> str:
         raise ValueError(
             f"Expression exceeds maximum allowed length of {MAX_EXPR_LENGTH} characters."
         )
+
+    # Convert all Latin uppercase letters to lowercase automatically before solving/plotting.
+    text = text.lower()
 
     # Translate numerals and single-character Unicode math operators.
     text = text.translate(_CHAR_TRANSLATION)
@@ -458,6 +464,19 @@ def _build_solve_steps_ar(
     else:
         sol_str = ", ".join(str(s) for s in solutions)
         steps.append(f"إذن مجموعة الحل النهائية هي: {var} = {sol_str}.")
+
+    # If the equation has a second variable (e.g. y alongside x), also show y in terms of x.
+    other_vars = sorted(diff_expr.free_symbols - {var}, key=str)
+    if len(other_vars) == 1:
+        other_var = other_vars[0]
+        try:
+            other_sols = sp.solve(sp.Eq(lhs, rhs), other_var)
+            if isinstance(other_sols, list) and len(other_sols) == 1:
+                steps.append(
+                    f"وكدالة في متغيرين، نقدر نكتبها على صورة: {other_var} = {sp.simplify(other_sols[0])} (وتقدر ترسمها مباشرة!)."
+                )
+        except Exception:
+            pass
     return steps
 
 
@@ -776,16 +795,232 @@ def _find_real_roots(
     return unique_roots[:12]
 
 
+def _find_equation_intercepts(
+    eq_expr: sp.Expr,
+    target_var: sp.Symbol,
+    zero_var: sp.Symbol,
+    lo: float,
+    hi: float,
+) -> list[float]:
+    """Find real intercepts along an axis by substituting zero_var = 0 and solving for target_var."""
+    vals: list[float] = []
+    try:
+        sub_expr = sp.simplify(eq_expr.subs(zero_var, 0))
+        sol_set = sp.solveset(sub_expr, target_var, domain=sp.S.Reals)
+        if isinstance(sol_set, sp.FiniteSet):
+            for s in sol_set:
+                num = _to_numeric(s)
+                if num is not None and lo <= num <= hi:
+                    vals.append(round(num, 4))
+    except Exception:
+        pass
+    vals.sort()
+    unique_vals: list[float] = []
+    for v in vals:
+        if not unique_vals or abs(v - unique_vals[-1]) > 1e-3:
+            unique_vals.append(0.0 if abs(v) < 1e-6 else v)
+    return unique_vals[:12]
+
+
+def _plot_implicit_two_var_equation(
+    lhs: sp.Expr,
+    rhs: sp.Expr,
+    eq_expr: sp.Expr,
+    var: sp.Symbol,
+    y_sym: sp.Symbol,
+    x_lo: float,
+    x_hi: float,
+    y_solutions: list[sp.Basic],
+) -> dict[str, Any]:
+    """Plot a 2-variable implicit equation F(x, y) = 0 using a dark-themed contour plot."""
+    var_name = str(var)
+    y_name = str(y_sym)
+    eq_latex = f"{sp.latex(lhs)} = {sp.latex(rhs)}"
+
+    # Determine smart y-axis bounds from real branches if available, else match x domain.
+    y_lo, y_hi = x_lo, x_hi
+    sample_ys: list[np.ndarray] = []
+    x_probe = np.linspace(x_lo, x_hi, 300)
+    for sol in y_solutions[:4]:
+        try:
+            f_branch = sp.lambdify(var, sol, modules=["numpy"])
+            with np.errstate(all="ignore"):
+                raw_y = f_branch(x_probe)
+            arr_y = np.asarray(raw_y)
+            if np.ndim(arr_y) == 0:
+                arr_y = np.full_like(x_probe, arr_y)
+            if np.iscomplexobj(arr_y):
+                real_y = np.where(np.abs(arr_y.imag) < 1e-6, arr_y.real, np.nan).astype(float)
+            else:
+                real_y = arr_y.astype(float)
+            finite_y = real_y[np.isfinite(real_y)]
+            if finite_y.size > 0:
+                sample_ys.append(finite_y)
+        except Exception:
+            continue
+
+    if sample_ys:
+        all_y = np.concatenate(sample_ys)
+        y_low_pct, y_high_pct = np.percentile(all_y, [2, 98])
+        y_span = max(float(y_high_pct - y_low_pct), 2.0)
+        y_pad = y_span * 0.22
+        y_lo = float(y_low_pct - y_pad)
+        y_hi = float(y_high_pct + y_pad)
+
+    # Evaluate F(x, y) = lhs - rhs on a 2D meshgrid.
+    f_xy = sp.lambdify((var, y_sym), eq_expr, modules=["numpy"])
+    grid_n = 420
+    xs = np.linspace(x_lo, x_hi, grid_n)
+    ys = np.linspace(y_lo, y_hi, grid_n)
+    X, Y = np.meshgrid(xs, ys)
+
+    with np.errstate(all="ignore"):
+        Z_raw = f_xy(X, Y)
+    Z_arr = np.asarray(Z_raw)
+    if np.ndim(Z_arr) == 0:
+        Z = np.full_like(X, float(np.real(Z_arr)), dtype=float)
+    elif np.iscomplexobj(Z_arr):
+        Z = np.where(np.abs(Z_arr.imag) < 1e-7, Z_arr.real, np.nan).astype(float)
+    else:
+        Z = Z_arr.astype(float)
+    Z = np.where(np.isfinite(Z), Z, np.nan)
+
+    valid_z = Z[np.isfinite(Z)]
+    if valid_z.size == 0 or (np.nanmin(valid_z) > 0) or (np.nanmax(valid_z) < 0):
+        raise ValueError("Equation has no real points to plot on the selected domain.")
+
+    roots = _find_equation_intercepts(eq_expr, var, y_sym, x_lo, x_hi)
+    y_intercepts = _find_equation_intercepts(eq_expr, y_sym, var, y_lo, y_hi)
+    y_intercept: float | None = y_intercepts[0] if y_intercepts else None
+
+    # ---- Render Thread-Safe Dark-Themed Figure ----
+    bg_color = "#0b1220"
+    grid_color = "#1e293b"
+    axis_color = "#64748b"
+    text_color = "#e2e8f0"
+    curve_color = "#38bdf8"
+    accent_color = "#818cf8"
+    intercept_color = "#34d399"
+
+    fig = Figure(figsize=(8.0, 5.0), dpi=160, facecolor=bg_color)
+    canvas = FigureCanvasAgg(fig)
+    ax = fig.add_subplot(111, facecolor=bg_color)
+
+    ax.grid(True, which="major", color=grid_color, linestyle="--", linewidth=0.8, alpha=0.85)
+    ax.set_axisbelow(True)
+    for spine in ax.spines.values():
+        spine.set_color("#334155")
+        spine.set_linewidth(0.9)
+
+    if y_lo <= 0 <= y_hi:
+        ax.axhline(0, color=axis_color, linewidth=1.1, alpha=0.85, zorder=2)
+    if x_lo <= 0 <= x_hi:
+        ax.axvline(0, color=axis_color, linewidth=1.1, alpha=0.85, zorder=2)
+
+    # Subtle glow + crisp implicit contour F(x, y) = 0
+    ax.contour(X, Y, Z, levels=[0.0], colors=[curve_color], linewidths=6.0, alpha=0.18, zorder=3)
+    ax.contour(X, Y, Z, levels=[0.0], colors=[curve_color], linewidths=2.3, zorder=4)
+
+    legend_handles: list[Any] = [
+        Line2D([0], [0], color=curve_color, linewidth=2.3, label=rf"${eq_latex}$")
+    ]
+
+    if roots:
+        h_roots = ax.scatter(
+            roots,
+            [0.0] * len(roots),
+            color=accent_color,
+            edgecolor="#f8fafc",
+            linewidth=1.1,
+            s=54,
+            zorder=5,
+            label="Roots",
+        )
+        legend_handles.append(h_roots)
+        for r in roots[:6]:
+            ax.annotate(
+                f"({r:g}, 0)",
+                xy=(r, 0.0),
+                xytext=(0, 10),
+                textcoords="offset points",
+                ha="center",
+                fontsize=8,
+                color="#c7d2fe",
+                zorder=6,
+            )
+
+    if y_intercepts and x_lo <= 0 <= x_hi:
+        h_yint = ax.scatter(
+            [0.0] * len(y_intercepts),
+            y_intercepts,
+            color=intercept_color,
+            edgecolor="#f8fafc",
+            linewidth=1.1,
+            s=54,
+            zorder=5,
+            label="y-intercept",
+        )
+        legend_handles.append(h_yint)
+        for yi in y_intercepts[:4]:
+            ax.annotate(
+                f"(0, {yi:g})",
+                xy=(0.0, yi),
+                xytext=(10, 4),
+                textcoords="offset points",
+                ha="left",
+                fontsize=8,
+                color="#a7f3d0",
+                zorder=6,
+            )
+
+    ax.set_xlim(x_lo, x_hi)
+    ax.set_ylim(y_lo, y_hi)
+    ax.tick_params(colors="#94a3b8", labelsize=9)
+    ax.set_xlabel(var_name, color=text_color, fontsize=11, labelpad=6)
+    ax.set_ylabel(y_name, color=text_color, fontsize=11, labelpad=6)
+    ax.set_title(rf"${eq_latex}$", color="#f8fafc", fontsize=13, pad=12)
+
+    legend = ax.legend(
+        handles=legend_handles,
+        loc="upper right",
+        facecolor="#0f172a",
+        edgecolor="#334155",
+        labelcolor=text_color,
+        fontsize=8.5,
+        framealpha=0.9,
+    )
+    if legend is not None:
+        legend.set_zorder(7)
+
+    fig.tight_layout()
+
+    buf = io.BytesIO()
+    canvas.print_png(buf)
+    buf.seek(0)
+    image_b64 = base64.b64encode(buf.read()).decode("ascii")
+    buf.close()
+
+    return {
+        "ok": True,
+        "image_base64": image_b64,
+        "mime_type": "image/png",
+        "latex": eq_latex,
+        "roots": roots,
+        "y_intercept": y_intercept,
+        "domain": [x_lo, x_hi],
+    }
+
+
 def plot_function(
     expression: str,
     x_min: float = -10.0,
     x_max: float = 10.0,
     variable: str = "x",
 ) -> dict[str, Any]:
-    """Plot a 2D mathematical function as a sleek dark-themed high-DPI PNG (base64).
+    """Plot a 2D mathematical function or 2-variable equation as a dark-themed high-DPI PNG (base64).
 
     Args:
-        expression: Function expression (e.g. 'x^2 - 4', 'sin(x)', 'س^2 - 4').
+        expression: Function or 2-variable equation (e.g. 'x^2 - 4', '2x + 5y = 10', 'x^2 + y^2 = 25', 'س^2 - 4').
         x_min: Lower domain bound (default -10).
         x_max: Upper domain bound (default 10).
         variable: Independent variable name (default 'x').
@@ -804,10 +1039,79 @@ def plot_function(
 
         var_name = normalize_variable(variable)
         var = sp.Symbol(var_name)
+        y_name = "y" if var_name != "y" else "x"
+        y_sym = sp.Symbol(y_name)
         cleaned = normalize_expression(expression)
-        plot_expr_str = _strip_function_lhs(cleaned, var_name)
-        expr = parse_safe_expression(plot_expr_str, extra_symbols=(var_name,))
+
+        # Track display metadata for 2-variable equations (e.g. 2x + 5y = 10) vs 1D functions.
+        is_two_var_eq = False
+        title_latex = ""
+        legend_latex = ""
+        return_latex = ""
+        ylabel_text = f"f({var_name})"
+
+        if "=" in cleaned:
+            parts = cleaned.split("=")
+            if len(parts) != 2:
+                raise ValueError("Equation must contain exactly one '=' sign.")
+            lhs_str, rhs_str = parts[0].strip(), parts[1].strip()
+            if lhs_str in (f"f({var_name})", "f(x)", "g(x)", "h(x)"):
+                expr = parse_safe_expression(rhs_str, extra_symbols=(var_name,))
+            else:
+                lhs = parse_safe_expression(lhs_str, extra_symbols=(var_name, y_name))
+                rhs = parse_safe_expression(rhs_str, extra_symbols=(var_name, y_name))
+                eq_expr = sp.simplify(lhs - rhs)
+                free_syms = eq_expr.free_symbols
+
+                if y_sym in free_syms:
+                    extra_vars = free_syms - {var, y_sym}
+                    if extra_vars:
+                        names = ", ".join(sorted(str(s) for s in extra_vars))
+                        raise ValueError(
+                            f"Cannot plot 2D graph with extra free variables: {names}."
+                        )
+
+                    try:
+                        raw_y_sols = sp.solve(sp.Eq(lhs, rhs), y_sym)
+                    except Exception:
+                        raw_y_sols = []
+                    if not isinstance(raw_y_sols, list):
+                        raw_y_sols = [raw_y_sols]
+                    y_sols = [
+                        s for s in raw_y_sols if isinstance(s, sp.Basic) and y_sym not in s.free_symbols
+                    ]
+
+                    if len(y_sols) == 1:
+                        expr = sp.simplify(y_sols[0])
+                        is_two_var_eq = True
+                        eq_latex = f"{sp.latex(lhs)} = {sp.latex(rhs)}"
+                        solved_latex = f"{y_name} = {sp.latex(expr)}"
+                        title_latex = rf"${eq_latex}$"
+                        legend_latex = rf"${solved_latex}$"
+                        return_latex = eq_latex
+                        ylabel_text = y_name
+                    else:
+                        return _plot_implicit_two_var_equation(
+                            lhs=lhs,
+                            rhs=rhs,
+                            eq_expr=eq_expr,
+                            var=var,
+                            y_sym=y_sym,
+                            x_lo=x_lo,
+                            x_hi=x_hi,
+                            y_solutions=y_sols,
+                        )
+                else:
+                    # Single-variable equation like x^2 - 5x + 6 = 0 -> plot f(x) = lhs - rhs.
+                    expr = lhs - rhs
+        else:
+            expr = parse_safe_expression(cleaned, extra_symbols=(var_name,))
+
         expr_latex = sp.latex(expr)
+        if not is_two_var_eq:
+            title_latex = rf"$f({var_name}) = {expr_latex}$"
+            legend_latex = rf"$f({var_name}) = {expr_latex}$"
+            return_latex = expr_latex
 
         # Ensure only the target variable (or no variables) appears in the function.
         extra_vars = expr.free_symbols - {var}
@@ -902,7 +1206,7 @@ def plot_function(
             y_plot,
             color=curve_color,
             linewidth=2.3,
-            label=rf"$f({var_name}) = {expr_latex}$",
+            label=legend_latex,
             zorder=4,
         )
 
@@ -951,9 +1255,9 @@ def plot_function(
         ax.set_ylim(y_lim_lo, y_lim_hi)
         ax.tick_params(colors="#94a3b8", labelsize=9)
         ax.set_xlabel(var_name, color=text_color, fontsize=11, labelpad=6)
-        ax.set_ylabel(f"f({var_name})", color=text_color, fontsize=11, labelpad=6)
+        ax.set_ylabel(ylabel_text, color=text_color, fontsize=11, labelpad=6)
         ax.set_title(
-            rf"$f({var_name}) = {expr_latex}$",
+            title_latex,
             color="#f8fafc",
             fontsize=13,
             pad=12,
@@ -982,7 +1286,7 @@ def plot_function(
             "ok": True,
             "image_base64": image_b64,
             "mime_type": "image/png",
-            "latex": expr_latex,
+            "latex": return_latex,
             "roots": roots,
             "y_intercept": y_intercept,
             "domain": [x_lo, x_hi],

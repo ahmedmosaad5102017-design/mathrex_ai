@@ -193,6 +193,51 @@ def test_math_plot_quadratic_returns_png_and_roots() -> None:
     assert len(raw_png) > 5000
 
 
+def test_math_plot_two_variable_linear_equation() -> None:
+    for expr in ("2x + 5y = 10", "2X + 5Y = 10", "2س + 5ص = 10"):
+        res = client.post(
+            "/api/math/plot",
+            json={"expression": expr, "x_min": -10, "x_max": 10, "variable": "x"},
+        )
+        assert res.status_code == 200
+        data = res.json()
+        assert data["ok"] is True
+        assert data["roots"] == [5.0]
+        assert data["y_intercept"] == 2.0
+        assert "=" in data["latex"]
+        raw_png = base64.b64decode(data["image_base64"])
+        assert raw_png[:8] == b"\x89PNG\r\n\x1a\n"
+        assert len(raw_png) > 5000
+
+
+def test_math_plot_two_variable_implicit_circle() -> None:
+    res = client.post(
+        "/api/math/plot",
+        json={"expression": "X^2 + Y^2 = 25", "x_min": -10, "x_max": 10, "variable": "x"},
+    )
+    assert res.status_code == 200
+    data = res.json()
+    assert data["ok"] is True
+    assert data["roots"] == [-5.0, 5.0]
+    assert data["y_intercept"] in (-5.0, 5.0)
+    raw_png = base64.b64decode(data["image_base64"])
+    assert raw_png[:8] == b"\x89PNG\r\n\x1a\n"
+    assert len(raw_png) > 5000
+
+
+def test_math_solve_uppercase_and_two_variables() -> None:
+    res = client.post(
+        "/api/math/solve",
+        json={"expression": "2X + 5Y = 10", "operation": "auto", "variable": "X"},
+    )
+    assert res.status_code == 200
+    data = res.json()
+    assert data["ok"] is True
+    assert data["input_clean"] == "2x + 5y = 10"
+    assert "x = " in data["result_text"]
+    assert any("y =" in step for step in data["steps_ar"])
+
+
 # ---------------------------------------------------------------------------
 # /api/glossary/search
 # ---------------------------------------------------------------------------
