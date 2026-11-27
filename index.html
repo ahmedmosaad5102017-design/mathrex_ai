@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MathRex AI — مدرس الرياضيات الذكي المباشر</title>
+<link rel="icon" type="image/jpeg" href="assets/logo.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" crossorigin="anonymous">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" crossorigin="anonymous"></script>
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+
+<div class="math-bg" aria-hidden="true">
+    <span class="math-symbol" style="top:8%; left:10%; font-size:46px;">π</span>
+    <span class="math-symbol" style="top:18%; right:12%; font-size:52px;">∑</span>
+    <span class="math-symbol" style="top:48%; left:7%; font-size:40px;">√x</span>
+    <span class="math-symbol" style="top:65%; right:9%; font-size:48px;">∞</span>
+    <span class="math-symbol" style="bottom:12%; left:18%; font-size:42px;">÷</span>
+    <span class="math-symbol" style="bottom:14%; right:20%; font-size:44px;">x²</span>
+</div>
+
+<main class="app">
+    <header class="header">
+        <div class="brand">
+            <img src="assets/logo.jpg" alt="MathRex Logo" class="brand-badge">
+            <div class="brand-text">
+                <div class="brand-title">Math<span>Rex</span> AI</div>
+                <div class="brand-sub">مدرس الرياضيات الصوتي والذكي — المنهج المصري</div>
+            </div>
+        </div>
+
+        <div class="header-controls">
+            <select id="gradeSelect" class="grade-select" title="اختر المرحلة الدراسية" aria-label="المرحلة الدراسية">
+                <option value="Primary">🎒 ابتدائي (Primary)</option>
+                <option value="Prep" selected>📘 إعدادي (Prep)</option>
+                <option value="Secondary">🎓 ثانوي (Secondary)</option>
+            </select>
+
+            <div class="voice-select-wrap">
+                <select id="voiceSelect" class="voice-select" title="اختر صوت MathRex" aria-label="صوت MathRex">
+                    <option value="Puck" selected>صوت Puck</option>
+                    <option value="Aoede">صوت Aoede</option>
+                    <option value="Kore">صوت Kore</option>
+                    <option value="Charon">صوت Charon</option>
+                    <option value="Fenrir">صوت Fenrir</option>
+                </select>
+            </div>
+        </div>
+    </header>
+
+    <nav class="tab-bar" role="tablist" aria-label="أقسام MathRex AI">
+        <button type="button" class="tab-btn active" data-tab="voice" role="tab" aria-selected="true" aria-controls="tab-voice">
+            🎙️ المدرس الصوتي
+        </button>
+        <button type="button" class="tab-btn" data-tab="solver" role="tab" aria-selected="false" aria-controls="tab-solver">
+            🧮 حل ورسم المسائل
+        </button>
+    </nav>
+
+    <!-- TAB 1: LIVE VOICE TUTOR -->
+    <section id="tab-voice" class="tab-panel active" role="tabpanel">
+        <div class="voice-panel-inner">
+            <div class="orb-stage" id="orbStage">
+                <div class="ring ring-3" id="ring3"></div>
+                <div class="ring ring-2" id="ring2"></div>
+                <div class="ring ring-1" id="ring1"></div>
+                <div class="orb-core" id="orbCore" title="اضغط لبدء أو إنهاء المحادثة">
+                    <img src="assets/logo.jpg" alt="MathRex Mascot">
+                </div>
+            </div>
+
+            <div class="visualizer" id="visualizer" aria-hidden="true">
+                <div class="bar"></div><div class="bar"></div><div class="bar"></div>
+                <div class="bar"></div><div class="bar"></div><div class="bar"></div>
+                <div class="bar"></div><div class="bar"></div><div class="bar"></div>
+                <div class="bar"></div><div class="bar"></div><div class="bar"></div>
+            </div>
+
+            <div class="status-pill" id="statusPill">
+                <span class="status-dot"></span>
+                <span id="statusText">اضغط «ابدأ المحادثة» واسألني في أي مسألة رياضيات</span>
+            </div>
+
+            <div class="controls">
+                <button id="startBtn">🎙️ ابدأ المحادثة الصوتية</button>
+                <button id="muteBtn">🔇 كتم الميكروفون</button>
+                <button id="stopBtn">⏹️ إنهاء المحادثة</button>
+            </div>
+
+            <div class="transcript-box" id="transcriptBox">
+                <div class="transcript-empty" id="transcriptEmpty">
+                    مثال: «إزاي أحل معادلة س تربيع ناقص ٥ س زائد ٦ يساوي صفر؟»<br>
+                    تقدر تتكلم عادي وتقاطع MathRex في أي لحظة!
+                </div>
+            </div>
+
+            <div class="image-preview-bar" id="imagePreviewBar">
+                <div class="image-preview-info">
+                    <img id="imagePreviewThumb" class="image-preview-thumb" alt="معاينة الصورة">
+                    <span id="imagePreviewName" class="image-preview-name">صورة جاهزة للإرسال</span>
+                </div>
+                <button type="button" id="removeImgBtn" class="remove-img-btn" title="حذف الصورة">✕</button>
+            </div>
+
+            <form class="text-ask" id="textForm">
+                <input type="file" id="imageInput" accept="image/*" hidden>
+                <button type="button" id="uploadBtn" title="ارفع صورة مسألة أو سؤال">📷</button>
+                <input
+                    type="text"
+                    id="textInput"
+                    placeholder="اكتب مسألة أو ارفع صورة 📷 وهيرد عليك صوتياً..."
+                    autocomplete="off"
+                >
+                <button type="submit" id="sendTextBtn">إرسال</button>
+            </form>
+
+            <div class="hint">يعمل بالميكروفون + رفع صور المسائل باللهجة المصرية • يدعم المقاطعة الفورية</div>
+            <div class="error-log" id="errorLog"></div>
+        </div>
+    </section>
+
+    <!-- TAB 2: MATH SOLVER & GRAPHER -->
+    <section id="tab-solver" class="tab-panel" role="tabpanel">
+        <div class="panel-head">
+            <div class="panel-title">🧮 حل ورسم المسائل الرياضية بدقة SymPy</div>
+            <div class="panel-desc">اكتب أي معادلة أو دالة بالإنجليزي أو العربي (س، ٠-٩) واحصل على حل مؤكد خطوة بخطوة + رسم بياني عالي الدقة.</div>
+        </div>
+
+        <div class="surface-card">
+            <form class="solver-form" id="solverForm">
+                <div class="solver-row">
+                    <input
+                        type="text"
+                        id="solverInput"
+                        class="panel-input solver-expr-input"
+                        placeholder="x^2 - 5x + 6 = 0  أو  س^٢ - ٤ = ٠  أو  sin(x)/x"
+                        autocomplete="off"
+                    >
+                    <select id="solverOperation" class="math-select" aria-label="نوع العملية الرياضية">
+                        <option value="auto" selected>⚡ تلقائي (Auto)</option>
+                        <option value="solve">🔍 حل معادلة (Solve)</option>
+                        <option value="simplify">✨ تبسيط (Simplify)</option>
+                        <option value="factor">🧩 تحليل (Factor)</option>
+                        <option value="expand">📐 فك أقواس (Expand)</option>
+                        <option value="derivative">📈 مشتقة (Derivative)</option>
+                        <option value="integral">∫ تكامل (Integral)</option>
+                        <option value="limit">∞ نهاية (Limit)</option>
+                    </select>
+                </div>
+
+                <div class="example-chips" aria-label="أمثلة سريعة">
+                    <button type="button" class="chip-btn" data-expr="x^2 - 5x + 6 = 0" data-op="solve" data-plot="true">x^2 - 5x + 6 = 0</button>
+                    <button type="button" class="chip-btn" data-expr="sin(x)/x" data-op="limit" data-plot="true">sin(x)/x</button>
+                    <button type="button" class="chip-btn" data-expr="x^3 - 3x" data-op="derivative" data-plot="true">diff(x^3 - 3x)</button>
+                    <button type="button" class="chip-btn" data-expr="2س + ٥ = ١٥" data-op="solve">2س + ٥ = ١٥</button>
+                    <button type="button" class="chip-btn" data-expr="x^2 - 9" data-op="factor">factor(x^2 - 9)</button>
+                    <button type="button" class="chip-btn" data-expr="3x^2 + 2x" data-op="integral">∫(3x^2 + 2x)dx</button>
+                </div>
+
+                <div class="solver-actions">
+                    <div class="solver-btns">
+                        <button type="submit" id="solveBtn" class="btn-primary">🧮 حل المسألة</button>
+                        <button type="button" id="plotBtn" class="btn-secondary">📈 ارسم الدالة</button>
+                    </div>
+                    <div class="plot-range-group" title="مدى محور السينات للرسم">
+                        <span>x ∈ [</span>
+                        <input type="number" id="plotXMin" class="range-input" value="-10" step="1" aria-label="بداية محور x">
+                        <span>,</span>
+                        <input type="number" id="plotXMax" class="range-input" value="10" step="1" aria-label="نهاية محور x">
+                        <span>]</span>
+                    </div>
+                </div>
+            </form>
+        </div>
+
+        <div id="solverError" class="inline-error" style="display:none;"></div>
+        <div id="solverResultCard" class="surface-card" style="display:none;"></div>
+        <div id="solverPlotCard" class="surface-card" style="display:none;"></div>
+    </section>
+
+    <footer class="app-footer">dev <span>Omar Elbili</span></footer>
+</main>
+
+<script src="assets/app.js?v=2.1"></script>
+</body>
+</html>

@@ -1,0 +1,3159 @@
+[
+  {
+    "term": "number",
+    "arabic": "رقم / عدد",
+    "pronunciation": "NUM-ber",
+    "level": "P1-P6",
+    "example": "الـ number 7 أكبر من الـ number 5."
+  },
+  {
+    "term": "digit",
+    "arabic": "خانة / رقم",
+    "pronunciation": "DIJ-it",
+    "level": "P1-P6",
+    "example": "الـ number 482 فيه 3 digits."
+  },
+  {
+    "term": "place value",
+    "arabic": "القيمة المكانية",
+    "pronunciation": "PLAYSS VAL-yoo",
+    "level": "P2-P6",
+    "example": "في 352 الـ place value بتاعة الـ 5 هي 50."
+  },
+  {
+    "term": "ones",
+    "arabic": "آحاد",
+    "pronunciation": "WUNZ",
+    "level": "P1-P3",
+    "example": "في 47 الـ ones هي 7."
+  },
+  {
+    "term": "tens",
+    "arabic": "عشرات",
+    "pronunciation": "TENZ",
+    "level": "P1-P3",
+    "example": "في 47 الـ tens هي 4."
+  },
+  {
+    "term": "hundreds",
+    "arabic": "مئات",
+    "pronunciation": "HUN-dredz",
+    "level": "P2-P3",
+    "example": "في 352 الـ hundreds هي 3."
+  },
+  {
+    "term": "thousands",
+    "arabic": "آلاف",
+    "pronunciation": "THOW-zendz",
+    "level": "P3-P4",
+    "example": "في 4,205 الـ thousands هي 4."
+  },
+  {
+    "term": "even number",
+    "arabic": "عدد زوجي",
+    "pronunciation": "EE-ven NUM-ber",
+    "level": "P1-P6",
+    "example": "الـ 8 هو even number لأنه بيتقسم على 2."
+  },
+  {
+    "term": "odd number",
+    "arabic": "عدد فردي",
+    "pronunciation": "OD NUM-ber",
+    "level": "P1-P6",
+    "example": "الـ 9 هو odd number."
+  },
+  {
+    "term": "whole number",
+    "arabic": "عدد صحيح (كامل)",
+    "pronunciation": "HOLE NUM-ber",
+    "level": "P3-P6",
+    "example": "الـ 12 هو whole number."
+  },
+  {
+    "term": "integer",
+    "arabic": "عدد صحيح (موجب أو سالب)",
+    "pronunciation": "IN-ti-jer",
+    "level": "P6-Prep3",
+    "example": "الـ -3 و 0 و 5 كلهم integers."
+  },
+  {
+    "term": "positive number",
+    "arabic": "عدد موجب",
+    "pronunciation": "POZ-i-tiv NUM-ber",
+    "level": "P6-Prep3",
+    "example": "الـ 6 هو positive number."
+  },
+  {
+    "term": "negative number",
+    "arabic": "عدد سالب",
+    "pronunciation": "NEG-a-tiv NUM-ber",
+    "level": "P6-Prep3",
+    "example": "الـ -4 هو negative number."
+  },
+  {
+    "term": "natural numbers",
+    "arabic": "الأعداد الطبيعية",
+    "pronunciation": "NACH-ral NUM-berz",
+    "level": "Prep1",
+    "example": "الـ natural numbers هي أرقام العد زي 1 و 2 و 3. بعض الكتب بتضيف 0 معاهم، فاتبع تعريف كتاب الطالب."
+  },
+  {
+    "term": "rational number",
+    "arabic": "عدد نسبي",
+    "pronunciation": "RASH-nal NUM-ber",
+    "level": "Prep1-Prep2",
+    "example": "الـ 0.5 هو rational number لأنه 1/2."
+  },
+  {
+    "term": "irrational number",
+    "arabic": "عدد غير نسبي",
+    "pronunciation": "ir-RASH-nal NUM-ber",
+    "level": "Prep2-Prep3",
+    "example": "الـ square root of 2 هو irrational number."
+  },
+  {
+    "term": "prime number",
+    "arabic": "عدد أولي",
+    "pronunciation": "PRIME NUM-ber",
+    "level": "P4-Prep1",
+    "example": "الـ 7 هو prime number لأنه بيتقسم بس على 1 و 7."
+  },
+  {
+    "term": "composite number",
+    "arabic": "عدد غير أولي",
+    "pronunciation": "kom-POZ-it NUM-ber",
+    "level": "P4-Prep1",
+    "example": "الـ 12 هو composite number."
+  },
+  {
+    "term": "factor",
+    "arabic": "عامل",
+    "pronunciation": "FAK-ter",
+    "level": "P4-Prep1",
+    "example": "الـ factors بتاعة 12 هي 1 و 2 و 3 و 4 و 6 و 12."
+  },
+  {
+    "term": "multiple",
+    "arabic": "مضاعف",
+    "pronunciation": "MUL-ti-pul",
+    "level": "P3-Prep1",
+    "example": "الـ multiples بتاعة 5 هي 5 و 10 و 15."
+  },
+  {
+    "term": "GCF (greatest common factor)",
+    "arabic": "القاسم المشترك الأكبر",
+    "pronunciation": "JEE-SEE-EFF",
+    "level": "P5-Prep1",
+    "example": "الـ GCF بتاع 12 و 18 هو 6."
+  },
+  {
+    "term": "LCM (least common multiple)",
+    "arabic": "المضاعف المشترك الأصغر",
+    "pronunciation": "EL-SEE-EM",
+    "level": "P5-Prep1",
+    "example": "الـ LCM بتاع 4 و 6 هو 12."
+  },
+  {
+    "term": "divisible",
+    "arabic": "يقبل القسمة",
+    "pronunciation": "di-VIZ-i-bul",
+    "level": "P4-Prep1",
+    "example": "الـ 24 divisible by 3."
+  },
+  {
+    "term": "estimate",
+    "arabic": "تقدير",
+    "pronunciation": "ES-ti-mit",
+    "level": "P2-P6",
+    "example": "الـ estimate لـ 48 + 31 هو 50 + 30 = 80."
+  },
+  {
+    "term": "rounding",
+    "arabic": "التقريب",
+    "pronunciation": "ROWN-ding",
+    "level": "P3-P6",
+    "example": "لما نعمل rounding لـ 47 لأقرب 10 بتبقى 50."
+  },
+  {
+    "term": "addition",
+    "arabic": "جمع",
+    "pronunciation": "a-DISH-en",
+    "level": "P1-P6",
+    "example": "الـ addition: 5 + 3 = 8."
+  },
+  {
+    "term": "subtraction",
+    "arabic": "طرح",
+    "pronunciation": "sub-TRAK-shen",
+    "level": "P1-P6",
+    "example": "الـ subtraction: 9 - 4 = 5."
+  },
+  {
+    "term": "multiplication",
+    "arabic": "ضرب",
+    "pronunciation": "mul-ti-pli-KAY-shen",
+    "level": "P2-P6",
+    "example": "الـ multiplication: 6 × 7 = 42."
+  },
+  {
+    "term": "division",
+    "arabic": "قسمة",
+    "pronunciation": "di-VIZH-en",
+    "level": "P3-P6",
+    "example": "الـ division: 20 ÷ 4 = 5."
+  },
+  {
+    "term": "sum",
+    "arabic": "ناتج الجمع",
+    "pronunciation": "SUM",
+    "level": "P1-P6",
+    "example": "الـ sum بتاع 8 و 5 هو 13."
+  },
+  {
+    "term": "difference",
+    "arabic": "الفرق",
+    "pronunciation": "DIF-rens",
+    "level": "P1-P6",
+    "example": "الـ difference بين 10 و 4 هو 6."
+  },
+  {
+    "term": "product",
+    "arabic": "ناتج الضرب",
+    "pronunciation": "PROD-ukt",
+    "level": "P2-P6",
+    "example": "الـ product بتاع 3 و 4 هو 12."
+  },
+  {
+    "term": "quotient",
+    "arabic": "ناتج القسمة",
+    "pronunciation": "KWOH-shent",
+    "level": "P3-P6",
+    "example": "الـ quotient بتاع 20 ÷ 5 هو 4."
+  },
+  {
+    "term": "remainder",
+    "arabic": "الباقي",
+    "pronunciation": "ri-MAYN-der",
+    "level": "P3-P6",
+    "example": "17 ÷ 5 = 3 والـ remainder هو 2."
+  },
+  {
+    "term": "order of operations",
+    "arabic": "ترتيب العمليات",
+    "pronunciation": "OR-der uv op-er-AY-shenz",
+    "level": "P5-Prep1",
+    "example": "في 2 + 3 × 4 بنعمل الـ multiplication الأول، فالناتج 14."
+  },
+  {
+    "term": "brackets",
+    "arabic": "الأقواس",
+    "pronunciation": "BRAK-its",
+    "level": "P5-Prep3",
+    "example": "نحل اللي جوه الـ brackets الأول."
+  },
+  {
+    "term": "power",
+    "arabic": "أس",
+    "pronunciation": "POW-er",
+    "level": "P6-Prep3",
+    "example": "الـ 2 أس 3 يعني 2 × 2 × 2 = 8."
+  },
+  {
+    "term": "exponent",
+    "arabic": "الأس",
+    "pronunciation": "EK-spoh-nent",
+    "level": "Prep1-Prep3",
+    "example": "في 5^2 الـ exponent هو 2."
+  },
+  {
+    "term": "base",
+    "arabic": "الأساس",
+    "pronunciation": "BAYSS",
+    "level": "Prep1-Prep3",
+    "example": "في 5^2 الـ base هو 5."
+  },
+  {
+    "term": "square root",
+    "arabic": "الجذر التربيعي",
+    "pronunciation": "SKWAIR ROOT",
+    "level": "Prep1-Prep3",
+    "example": "الـ square root بتاع 49 هو 7. لكن المعادلة x^2 = 49 ليها حلين: 7 و -7."
+  },
+  {
+    "term": "cube root",
+    "arabic": "الجذر التكعيبي",
+    "pronunciation": "KYOOB ROOT",
+    "level": "Prep1-Prep3",
+    "example": "الـ cube root بتاع 27 هو 3 لأن 3 × 3 × 3 = 27."
+  },
+  {
+    "term": "square number",
+    "arabic": "عدد مربع",
+    "pronunciation": "SKWAIR NUM-ber",
+    "level": "P5-Prep1",
+    "example": "الـ 25 هو square number لأنه 5 × 5."
+  },
+  {
+    "term": "fraction",
+    "arabic": "كسر",
+    "pronunciation": "FRAK-shen",
+    "level": "P3-Prep3",
+    "example": "الـ fraction 3/4 يعني 3 أجزاء من 4."
+  },
+  {
+    "term": "numerator",
+    "arabic": "البسط",
+    "pronunciation": "NOO-mer-ay-ter",
+    "level": "P3-P6",
+    "example": "في 3/4 الـ numerator هو 3."
+  },
+  {
+    "term": "denominator",
+    "arabic": "المقام",
+    "pronunciation": "di-NOM-i-nay-ter",
+    "level": "P3-P6",
+    "example": "في 3/4 الـ denominator هو 4."
+  },
+  {
+    "term": "equivalent fractions",
+    "arabic": "كسور متكافئة",
+    "pronunciation": "i-KWIV-a-lent FRAK-shenz",
+    "level": "P4-P6",
+    "example": "الـ 1/2 و 2/4 هم equivalent fractions."
+  },
+  {
+    "term": "simplest form",
+    "arabic": "أبسط صورة",
+    "pronunciation": "SIM-plist FORM",
+    "level": "P4-Prep3",
+    "example": "الـ 6/8 في الـ simplest form هي 3/4."
+  },
+  {
+    "term": "improper fraction",
+    "arabic": "كسر غير فعلي",
+    "pronunciation": "im-PROP-er FRAK-shen",
+    "level": "P5-P6",
+    "example": "الـ 7/4 هو improper fraction."
+  },
+  {
+    "term": "mixed number",
+    "arabic": "عدد كسري",
+    "pronunciation": "MIXT NUM-ber",
+    "level": "P5-P6",
+    "example": "الـ 1 3/4 هو mixed number."
+  },
+  {
+    "term": "decimal",
+    "arabic": "كسر عشري",
+    "pronunciation": "DES-i-mul",
+    "level": "P4-Prep3",
+    "example": "الـ decimal 0.75 يعني 7 tenths و 5 hundredths، وبequals 3/4."
+  },
+  {
+    "term": "decimal point",
+    "arabic": "العلامة العشرية",
+    "pronunciation": "DES-i-mul POYNT",
+    "level": "P4-P6",
+    "example": "في 3.14 الـ decimal point بعد الـ 3."
+  },
+  {
+    "term": "percentage",
+    "arabic": "نسبة مئوية",
+    "pronunciation": "per-SEN-tij",
+    "level": "P5-Prep3",
+    "example": "الـ 50 percent يعني نص."
+  },
+  {
+    "term": "ratio",
+    "arabic": "النسبة",
+    "pronunciation": "RAY-shee-oh",
+    "level": "P6-Prep3",
+    "example": "الـ ratio بين 6 و 9 هو 2 : 3."
+  },
+  {
+    "term": "proportion",
+    "arabic": "التناسب",
+    "pronunciation": "pro-POR-shen",
+    "level": "P6-Prep3",
+    "example": "2/3 = 4/6 دي proportion."
+  },
+  {
+    "term": "rate",
+    "arabic": "معدل",
+    "pronunciation": "RAYT",
+    "level": "Prep1-Prep3",
+    "example": "السرعة 60 km per hour هي rate."
+  },
+  {
+    "term": "average",
+    "arabic": "المتوسط",
+    "pronunciation": "AV-rij",
+    "level": "P5-Prep3",
+    "example": "الـ average للأعداد 4 و 6 و 8: نجمعهم 18 ونقسم على 3 يطلع 6."
+  },
+  {
+    "term": "mean",
+    "arabic": "المتوسط الحسابي",
+    "pronunciation": "MEEN",
+    "level": "Prep1-Prep3",
+    "example": "الـ mean للأعداد 2 و 4 و 9: نجمعهم يطلع 15 ونقسم على 3 يطلع 5."
+  },
+  {
+    "term": "median",
+    "arabic": "الوسيط",
+    "pronunciation": "MEE-dee-an",
+    "level": "Prep2-Prep3",
+    "example": "الـ median لـ 3 و 5 و 9 هو 5. ولـ 2 و 4 و 6 و 8 هو 5 برضه، متوسط 4 و 6."
+  },
+  {
+    "term": "mode",
+    "arabic": "المنوال",
+    "pronunciation": "MOHD",
+    "level": "Prep2-Prep3",
+    "example": "الـ mode لـ 2 و 3 و 3 و 5 هو 3."
+  },
+  {
+    "term": "range",
+    "arabic": "المدى",
+    "pronunciation": "RAYNJ",
+    "level": "Prep2-Prep3",
+    "example": "الـ range لـ 4 و 9 و 12 هو 12 - 4 = 8."
+  },
+  {
+    "term": "frequency",
+    "arabic": "التكرار",
+    "pronunciation": "FREE-kwen-see",
+    "level": "Prep2-Prep3",
+    "example": "الـ frequency للرقم 3 هي 2."
+  },
+  {
+    "term": "data",
+    "arabic": "بيانات",
+    "pronunciation": "DAY-ta",
+    "level": "P4-Prep3",
+    "example": "بنسجل الـ data في table."
+  },
+  {
+    "term": "bar chart",
+    "arabic": "رسم بياني بالأعمدة",
+    "pronunciation": "BAR CHART",
+    "level": "P3-Prep3",
+    "example": "الـ bar chart بيوضح عدد الطلاب."
+  },
+  {
+    "term": "pie chart",
+    "arabic": "دائرة بيانية",
+    "pronunciation": "PYE CHART",
+    "level": "Prep1-Prep3",
+    "example": "الـ pie chart بيقسم الدايرة لأجزاء."
+  },
+  {
+    "term": "probability",
+    "arabic": "الاحتمال",
+    "pronunciation": "prob-a-BIL-i-tee",
+    "level": "Prep2-Prep3",
+    "example": "لو العملة fair، الـ probability إن تطلع head هي 1/2."
+  },
+  {
+    "term": "algebra",
+    "arabic": "الجبر",
+    "pronunciation": "AL-je-bra",
+    "level": "Prep1-Prep3",
+    "example": "في الـ algebra بنستخدم x مكان الرقم المجهول."
+  },
+  {
+    "term": "variable",
+    "arabic": "متغير",
+    "pronunciation": "VAIR-ee-a-bul",
+    "level": "Prep1-Prep3",
+    "example": "في 2x + 1 الـ variable هو x."
+  },
+  {
+    "term": "expression",
+    "arabic": "عبارة جبرية",
+    "pronunciation": "ik-SPRESH-en",
+    "level": "Prep1-Prep3",
+    "example": "الـ 3x + 5 هي expression، والـ 4 + 6 كمان expression."
+  },
+  {
+    "term": "equation",
+    "arabic": "معادلة",
+    "pronunciation": "i-KWAY-zhen",
+    "level": "Prep1-Prep3",
+    "example": "الـ equation: x + 3 = 10."
+  },
+  {
+    "term": "term",
+    "arabic": "حد",
+    "pronunciation": "TERM",
+    "level": "Prep1-Prep3",
+    "example": "في 3x + 5 فيه 2 terms."
+  },
+  {
+    "term": "coefficient",
+    "arabic": "المعامل",
+    "pronunciation": "koh-i-FISH-ent",
+    "level": "Prep1-Prep3",
+    "example": "في 7x الـ coefficient هو 7."
+  },
+  {
+    "term": "constant",
+    "arabic": "ثابت",
+    "pronunciation": "KON-stent",
+    "level": "Prep1-Prep3",
+    "example": "في 3x + 5 الـ constant هو 5."
+  },
+  {
+    "term": "solve",
+    "arabic": "يحل",
+    "pronunciation": "SOLV",
+    "level": "Prep1-Prep3",
+    "example": "Solve الـ equation x + 2 = 9 يطلع x = 7."
+  },
+  {
+    "term": "inequality",
+    "arabic": "متباينة",
+    "pronunciation": "in-i-KWOL-i-tee",
+    "level": "Prep2-Prep3",
+    "example": "الـ inequality: x > 3."
+  },
+  {
+    "term": "simplify",
+    "arabic": "يبسّط",
+    "pronunciation": "SIM-pli-fy",
+    "level": "Prep1-Prep3",
+    "example": "Simplify الـ expression 2x + 3x يطلع 5x."
+  },
+  {
+    "term": "expand",
+    "arabic": "يفك الأقواس",
+    "pronunciation": "ik-SPAND",
+    "level": "Prep2-Prep3",
+    "example": "Expand الـ 2(x + 3) يطلع 2x + 6."
+  },
+  {
+    "term": "factorise",
+    "arabic": "يحلل لعوامل",
+    "pronunciation": "FAK-te-rize",
+    "level": "Prep3",
+    "example": "Factorise الـ 2x + 6 يطلع 2(x + 3)."
+  },
+  {
+    "term": "substitute",
+    "arabic": "يعوّض",
+    "pronunciation": "SUB-sti-tyoot",
+    "level": "Prep1-Prep3",
+    "example": "Substitute x = 2 في 3x يطلع 6."
+  },
+  {
+    "term": "like terms",
+    "arabic": "حدود متشابهة",
+    "pronunciation": "LIKE TERMZ",
+    "level": "Prep1-Prep3",
+    "example": "الـ 3x و 5x هم like terms."
+  },
+  {
+    "term": "pattern",
+    "arabic": "نمط",
+    "pronunciation": "PAT-ern",
+    "level": "P1-Prep3",
+    "example": "الـ pattern: 2, 4, 6, 8."
+  },
+  {
+    "term": "sequence",
+    "arabic": "متتابعة",
+    "pronunciation": "SEE-kwens",
+    "level": "P5-Prep3",
+    "example": "الـ sequence 3, 6, 9 بتزيد 3 كل مرة."
+  },
+  {
+    "term": "function",
+    "arabic": "دالة",
+    "pronunciation": "FUNK-shen",
+    "level": "Prep3",
+    "example": "الـ function f(x) = 2x + 1: لما x = 3 الـ output بيبقى 7."
+  },
+  {
+    "term": "coordinates",
+    "arabic": "الإحداثيات",
+    "pronunciation": "koh-OR-di-nits",
+    "level": "P6-Prep3",
+    "example": "النقطة (2, 3) الـ x فيها 2 والـ y فيها 3."
+  },
+  {
+    "term": "x-axis",
+    "arabic": "المحور الأفقي (السيني)",
+    "pronunciation": "EKS AK-sis",
+    "level": "Prep1-Prep3",
+    "example": "الـ x-axis هو الخط الأفقي."
+  },
+  {
+    "term": "y-axis",
+    "arabic": "المحور الرأسي (الصادي)",
+    "pronunciation": "WYE AK-sis",
+    "level": "Prep1-Prep3",
+    "example": "الـ y-axis هو الخط الرأسي."
+  },
+  {
+    "term": "origin",
+    "arabic": "نقطة الأصل",
+    "pronunciation": "OR-i-jin",
+    "level": "Prep1-Prep3",
+    "example": "الـ origin هي (0, 0)."
+  },
+  {
+    "term": "slope",
+    "arabic": "الميل",
+    "pronunciation": "SLOHP",
+    "level": "Prep3",
+    "example": "لو الخط بيطلع 2 لما بنتحرك 1 لليمين، الـ slope بتاعه 2."
+  },
+  {
+    "term": "shape",
+    "arabic": "شكل",
+    "pronunciation": "SHAYP",
+    "level": "P1-P6",
+    "example": "الـ shape ده triangle."
+  },
+  {
+    "term": "point",
+    "arabic": "نقطة",
+    "pronunciation": "POYNT",
+    "level": "P1-Prep3",
+    "example": "الـ point A على الخط."
+  },
+  {
+    "term": "line",
+    "arabic": "خط مستقيم",
+    "pronunciation": "LINE",
+    "level": "P2-Prep3",
+    "example": "الـ line بيمر بنقطتين."
+  },
+  {
+    "term": "line segment",
+    "arabic": "قطعة مستقيمة",
+    "pronunciation": "LINE SEG-ment",
+    "level": "P3-Prep3",
+    "example": "الـ line segment AB طوله 5 cm."
+  },
+  {
+    "term": "ray",
+    "arabic": "شعاع",
+    "pronunciation": "RAY",
+    "level": "P4-Prep3",
+    "example": "الـ ray بيبدأ من نقطة ومالوش نهاية."
+  },
+  {
+    "term": "angle",
+    "arabic": "زاوية",
+    "pronunciation": "ANG-gul",
+    "level": "P3-Prep3",
+    "example": "الـ angle ده 90 degrees."
+  },
+  {
+    "term": "degree",
+    "arabic": "درجة",
+    "pronunciation": "di-GREE",
+    "level": "P4-Prep3",
+    "example": "الـ angle قياسها 60 degrees."
+  },
+  {
+    "term": "right angle",
+    "arabic": "زاوية قائمة",
+    "pronunciation": "RITE ANG-gul",
+    "level": "P3-Prep3",
+    "example": "الـ right angle قياسها 90 degrees."
+  },
+  {
+    "term": "acute angle",
+    "arabic": "زاوية حادة",
+    "pronunciation": "a-KYOOT ANG-gul",
+    "level": "P4-Prep3",
+    "example": "الـ 45 degrees هي acute angle."
+  },
+  {
+    "term": "obtuse angle",
+    "arabic": "زاوية منفرجة",
+    "pronunciation": "ob-TYOOSS ANG-gul",
+    "level": "P4-Prep3",
+    "example": "الـ 120 degrees هي obtuse angle."
+  },
+  {
+    "term": "straight angle",
+    "arabic": "زاوية مستقيمة",
+    "pronunciation": "STRAYT ANG-gul",
+    "level": "P4-Prep3",
+    "example": "الـ straight angle قياسها 180 degrees."
+  },
+  {
+    "term": "reflex angle",
+    "arabic": "زاوية منعكسة",
+    "pronunciation": "REE-fleks ANG-gul",
+    "level": "Prep1-Prep3",
+    "example": "الـ 200 degrees هي reflex angle."
+  },
+  {
+    "term": "complementary angles",
+    "arabic": "زاويتان متتامتان",
+    "pronunciation": "kom-pli-MEN-ta-ree ANG-gulz",
+    "level": "Prep1-Prep3",
+    "example": "الـ 30 و 60 degrees هم complementary angles."
+  },
+  {
+    "term": "supplementary angles",
+    "arabic": "زاويتان متكاملتان",
+    "pronunciation": "sup-li-MEN-ta-ree ANG-gulz",
+    "level": "Prep1-Prep3",
+    "example": "الـ 70 و 110 degrees هم supplementary angles."
+  },
+  {
+    "term": "parallel lines",
+    "arabic": "خطوط متوازية",
+    "pronunciation": "PA-ra-lel LINEZ",
+    "level": "P4-Prep3",
+    "example": "الـ parallel lines عمرهم ما يتقابلوا."
+  },
+  {
+    "term": "perpendicular lines",
+    "arabic": "خطوط متعامدة",
+    "pronunciation": "per-pen-DIK-yoo-ler LINEZ",
+    "level": "P4-Prep3",
+    "example": "الـ perpendicular lines بيعملوا 90 degrees."
+  },
+  {
+    "term": "triangle",
+    "arabic": "مثلث",
+    "pronunciation": "TRY-ang-gul",
+    "level": "P1-Prep3",
+    "example": "الـ triangle له 3 sides و 3 angles."
+  },
+  {
+    "term": "equilateral triangle",
+    "arabic": "مثلث متساوي الأضلاع",
+    "pronunciation": "ee-kwi-LAT-er-al TRY-ang-gul",
+    "level": "Prep1-Prep3",
+    "example": "في الـ equilateral triangle كل angle بـ 60 degrees."
+  },
+  {
+    "term": "isosceles triangle",
+    "arabic": "مثلث متساوي الساقين",
+    "pronunciation": "eye-SOS-e-leez TRY-ang-gul",
+    "level": "Prep1-Prep3",
+    "example": "الـ isosceles triangle فيه 2 base angles متساويين."
+  },
+  {
+    "term": "scalene triangle",
+    "arabic": "مثلث مختلف الأضلاع",
+    "pronunciation": "SKAY-leen TRY-ang-gul",
+    "level": "Prep1-Prep3",
+    "example": "الـ scalene triangle أضلاعه كلها مختلفة."
+  },
+  {
+    "term": "right-angled triangle",
+    "arabic": "مثلث قائم الزاوية",
+    "pronunciation": "RITE ANG-guld TRY-ang-gul",
+    "level": "Prep1-Prep3",
+    "example": "في الـ right-angled triangle فيه angle بـ 90 degrees."
+  },
+  {
+    "term": "hypotenuse",
+    "arabic": "الوتر",
+    "pronunciation": "hy-POT-en-yoos",
+    "level": "Prep2-Prep3",
+    "example": "الـ hypotenuse هو الضلع المقابل للزاوية القائمة."
+  },
+  {
+    "term": "Pythagorean theorem",
+    "arabic": "نظرية فيثاغورس",
+    "pronunciation": "pi-thag-o-REE-an THEER-em",
+    "level": "Prep2-Prep3",
+    "example": "الـ Pythagorean theorem: 3^2 + 4^2 = 5^2."
+  },
+  {
+    "term": "square",
+    "arabic": "مربع",
+    "pronunciation": "SKWAIR",
+    "level": "P1-Prep3",
+    "example": "الـ square أضلاعه كلها 5 cm."
+  },
+  {
+    "term": "rectangle",
+    "arabic": "مستطيل",
+    "pronunciation": "REK-tang-gul",
+    "level": "P1-Prep3",
+    "example": "الـ rectangle طوله 8 cm وعرضه 3 cm."
+  },
+  {
+    "term": "parallelogram",
+    "arabic": "متوازي أضلاع",
+    "pronunciation": "pa-ra-LEL-o-gram",
+    "level": "P5-Prep3",
+    "example": "الـ parallelogram كل ضلعين متقابلين parallel."
+  },
+  {
+    "term": "rhombus",
+    "arabic": "معين",
+    "pronunciation": "ROM-bus",
+    "level": "Prep1-Prep3",
+    "example": "الـ rhombus أضلاعه الأربعة متساوية."
+  },
+  {
+    "term": "trapezium (US: trapezoid)",
+    "arabic": "شبه منحرف",
+    "pronunciation": "tra-PEE-zee-um",
+    "level": "P5-Prep3",
+    "example": "الـ trapezium فيه ضلعين parallel. في بعض الكتب بتقول trapezoid، وهو نفس الشكل."
+  },
+  {
+    "term": "quadrilateral",
+    "arabic": "شكل رباعي",
+    "pronunciation": "kwod-ri-LAT-er-al",
+    "level": "P4-Prep3",
+    "example": "الـ square هو quadrilateral."
+  },
+  {
+    "term": "polygon",
+    "arabic": "مضلع",
+    "pronunciation": "POL-i-gon",
+    "level": "P5-Prep3",
+    "example": "الـ pentagon هو polygon له 5 sides."
+  },
+  {
+    "term": "circle",
+    "arabic": "دائرة",
+    "pronunciation": "SER-kul",
+    "level": "P1-Prep3",
+    "example": "الـ circle ده radius بتاعه 3 cm."
+  },
+  {
+    "term": "radius",
+    "arabic": "نصف القطر",
+    "pronunciation": "RAY-dee-us",
+    "level": "P6-Prep3",
+    "example": "الـ radius هو نص الـ diameter."
+  },
+  {
+    "term": "diameter",
+    "arabic": "القطر",
+    "pronunciation": "dy-AM-i-ter",
+    "level": "P6-Prep3",
+    "example": "لو الـ radius 5 يبقى الـ diameter 10."
+  },
+  {
+    "term": "circumference",
+    "arabic": "محيط الدائرة",
+    "pronunciation": "ser-KUM-fer-ens",
+    "level": "P6-Prep3",
+    "example": "الـ circumference = 2 × pi × radius."
+  },
+  {
+    "term": "pi",
+    "arabic": "ط (باي)",
+    "pronunciation": "PYE",
+    "level": "P6-Prep3",
+    "example": "الـ pi تقريبًا 3.14."
+  },
+  {
+    "term": "perimeter",
+    "arabic": "المحيط",
+    "pronunciation": "pe-RIM-i-ter",
+    "level": "P3-Prep3",
+    "example": "الـ perimeter للـ square ضلعه 4 cm هو 16 cm."
+  },
+  {
+    "term": "area",
+    "arabic": "المساحة",
+    "pronunciation": "AIR-ee-a",
+    "level": "P3-Prep3",
+    "example": "الـ area للـ rectangle = length × width."
+  },
+  {
+    "term": "volume",
+    "arabic": "الحجم",
+    "pronunciation": "VOL-yoom",
+    "level": "P6-Prep3",
+    "example": "الـ volume للـ cube ضلعه 2 cm هو 8 cubic cm."
+  },
+  {
+    "term": "cube",
+    "arabic": "مكعب",
+    "pronunciation": "KYOOB",
+    "level": "P3-Prep3",
+    "example": "الـ cube له 6 faces و 12 edges."
+  },
+  {
+    "term": "cuboid",
+    "arabic": "متوازي مستطيلات",
+    "pronunciation": "KYOO-boyd",
+    "level": "P5-Prep3",
+    "example": "الـ cuboid له length و width و height."
+  },
+  {
+    "term": "cylinder",
+    "arabic": "أسطوانة",
+    "pronunciation": "SIL-in-der",
+    "level": "P6-Prep3",
+    "example": "علبة المشروب شكلها cylinder."
+  },
+  {
+    "term": "cone",
+    "arabic": "مخروط",
+    "pronunciation": "KOHN",
+    "level": "P6-Prep3",
+    "example": "الـ cone له قاعدة دايرية واحدة ورأس واحد."
+  },
+  {
+    "term": "sphere",
+    "arabic": "كرة",
+    "pronunciation": "SFEER",
+    "level": "P6-Prep3",
+    "example": "الكورة شكلها sphere."
+  },
+  {
+    "term": "face",
+    "arabic": "وجه",
+    "pronunciation": "FAYSS",
+    "level": "P3-Prep3",
+    "example": "الـ cube له 6 faces."
+  },
+  {
+    "term": "edge",
+    "arabic": "حرف",
+    "pronunciation": "EJ",
+    "level": "P3-Prep3",
+    "example": "الـ cube له 12 edges."
+  },
+  {
+    "term": "vertex",
+    "arabic": "رأس",
+    "pronunciation": "VER-teks",
+    "level": "P3-Prep3",
+    "example": "الـ cube له 8 vertices."
+  },
+  {
+    "term": "symmetry",
+    "arabic": "التماثل",
+    "pronunciation": "SIM-e-tree",
+    "level": "P3-Prep3",
+    "example": "الـ square له 4 lines of symmetry."
+  },
+  {
+    "term": "line of symmetry",
+    "arabic": "محور التماثل",
+    "pronunciation": "LINE uv SIM-e-tree",
+    "level": "P3-Prep3",
+    "example": "الـ square له 4 lines of symmetry، والـ circle له عدد لا نهائي منهم."
+  },
+  {
+    "term": "reflection",
+    "arabic": "انعكاس",
+    "pronunciation": "ri-FLEK-shen",
+    "level": "Prep2-Prep3",
+    "example": "عملنا reflection للـ triangle حوالين الـ y-axis."
+  },
+  {
+    "term": "rotation",
+    "arabic": "دوران",
+    "pronunciation": "roh-TAY-shen",
+    "level": "Prep2-Prep3",
+    "example": "عملنا rotation بزاوية 90 degrees."
+  },
+  {
+    "term": "translation",
+    "arabic": "انسحاب",
+    "pronunciation": "trans-LAY-shen",
+    "level": "Prep2-Prep3",
+    "example": "عملنا translation 3 units يمين."
+  },
+  {
+    "term": "congruent",
+    "arabic": "متطابق",
+    "pronunciation": "KONG-groo-ent",
+    "level": "Prep2-Prep3",
+    "example": "الـ triangles دي congruent."
+  },
+  {
+    "term": "similar",
+    "arabic": "متشابه",
+    "pronunciation": "SIM-i-ler",
+    "level": "Prep3",
+    "example": "الـ triangles دي similar لأن angles متساوية."
+  },
+  {
+    "term": "length",
+    "arabic": "الطول",
+    "pronunciation": "LENGKTH",
+    "level": "P1-P6",
+    "example": "الـ length بتاع الكتاب 20 cm."
+  },
+  {
+    "term": "width",
+    "arabic": "العرض",
+    "pronunciation": "WIDTH",
+    "level": "P2-P6",
+    "example": "الـ width بتاع المكتب 60 cm."
+  },
+  {
+    "term": "height",
+    "arabic": "الارتفاع",
+    "pronunciation": "HITE",
+    "level": "P2-P6",
+    "example": "الـ height بتاعه 10 cm."
+  },
+  {
+    "term": "centimetre (cm)",
+    "arabic": "سنتيمتر",
+    "pronunciation": "SEN-ti-mee-ter",
+    "level": "P2-P6",
+    "example": "القلم طوله 15 cm."
+  },
+  {
+    "term": "metre (m)",
+    "arabic": "متر",
+    "pronunciation": "MEE-ter",
+    "level": "P2-P6",
+    "example": "الفصل طوله 8 m."
+  },
+  {
+    "term": "kilometre (km)",
+    "arabic": "كيلومتر",
+    "pronunciation": "KIL-o-mee-ter / ki-LOM-i-ter",
+    "level": "P3-P6",
+    "example": "المسافة 5 km."
+  },
+  {
+    "term": "gram (g)",
+    "arabic": "جرام",
+    "pronunciation": "GRAM",
+    "level": "P3-P6",
+    "example": "التفاحة وزنها 150 g."
+  },
+  {
+    "term": "kilogram (kg)",
+    "arabic": "كيلوجرام",
+    "pronunciation": "KIL-o-gram",
+    "level": "P3-P6",
+    "example": "الشنطة وزنها 3 kg."
+  },
+  {
+    "term": "litre (L)",
+    "arabic": "لتر",
+    "pronunciation": "LEE-ter",
+    "level": "P3-P6",
+    "example": "الزجاجة فيها 2 L."
+  },
+  {
+    "term": "speed",
+    "arabic": "السرعة",
+    "pronunciation": "SPEED",
+    "level": "Prep1-Prep3",
+    "example": "العربية سرعتها 60 km per hour."
+  },
+  {
+    "term": "distance",
+    "arabic": "المسافة",
+    "pronunciation": "DIS-tens",
+    "level": "Prep1-Prep3",
+    "example": "الـ distance 120 km."
+  },
+  {
+    "term": "set",
+    "arabic": "مجموعة",
+    "pronunciation": "SET",
+    "level": "Prep1-Prep3",
+    "example": "الـ set A = {1, 2, 3}."
+  },
+  {
+    "term": "element",
+    "arabic": "عنصر",
+    "pronunciation": "EL-i-ment",
+    "level": "Prep1-Prep3",
+    "example": "الرقم 2 هو element في الـ set A."
+  },
+  {
+    "term": "union",
+    "arabic": "اتحاد",
+    "pronunciation": "YOO-nyen",
+    "level": "Prep1-Prep3",
+    "example": "الـ union لـ {1, 2} و {2, 3} هو {1, 2, 3}."
+  },
+  {
+    "term": "intersection",
+    "arabic": "تقاطع",
+    "pronunciation": "in-ter-SEK-shen",
+    "level": "Prep1-Prep3",
+    "example": "الـ intersection لـ {1, 2} و {2, 3} هو {2}."
+  },
+  {
+    "term": "empty set",
+    "arabic": "المجموعة الخالية",
+    "pronunciation": "EMP-tee SET",
+    "level": "Prep1-Prep3",
+    "example": "الـ empty set بنكتبها {}."
+  },
+  {
+    "term": "greater than",
+    "arabic": "أكبر من",
+    "pronunciation": "GRAY-ter THAN",
+    "level": "P2-Prep3",
+    "example": "الـ 9 greater than 5."
+  },
+  {
+    "term": "less than",
+    "arabic": "أصغر من",
+    "pronunciation": "LESS THAN",
+    "level": "P2-Prep3",
+    "example": "الـ 3 less than 8."
+  },
+  {
+    "term": "equal to",
+    "arabic": "يساوي",
+    "pronunciation": "EE-kwul TOO",
+    "level": "P1-Prep3",
+    "example": "الـ 2 + 2 equal to 4."
+  },
+  {
+    "term": "is not equal to",
+    "arabic": "لا يساوي",
+    "pronunciation": "IZ NOT EE-kwul TOO",
+    "level": "Prep1-Prep3",
+    "example": "الـ 3 is not equal to 5."
+  },
+  {
+    "term": "absolute value",
+    "arabic": "القيمة المطلقة",
+    "pronunciation": "AB-so-loot VAL-yoo",
+    "level": "Prep1-Prep3",
+    "example": "الـ absolute value لـ -5 هي 5."
+  },
+  {
+    "term": "scientific notation",
+    "arabic": "الصيغة العلمية",
+    "pronunciation": "sy-en-TIF-ik noh-TAY-shen",
+    "level": "Prep3",
+    "example": "الـ 3000 بنكتبها 3 × 10^3."
+  },
+  {
+    "term": "reciprocal",
+    "arabic": "المعكوس الضربي",
+    "pronunciation": "ri-SIP-ruh-kul",
+    "level": "P5-Prep1",
+    "example": "الـ reciprocal بتاع 4 هو 1/4 لأن 4 times 1/4 equals 1."
+  },
+  {
+    "term": "common denominator",
+    "arabic": "مقام مشترك",
+    "pronunciation": "KOM-un dih-NOM-i-nay-ter",
+    "level": "P4-Prep1",
+    "example": "عشان تجمع 1/2 و 1/3 نوحّد الـ denominator على 6."
+  },
+  {
+    "term": "lowest common denominator",
+    "arabic": "أصغر مقام مشترك",
+    "pronunciation": "LOH-est KOM-un dih-NOM-i-nay-ter",
+    "level": "P5-Prep1",
+    "example": "الـ lowest common denominator لـ 1/4 و 1/6 هو 12."
+  },
+  {
+    "term": "tenths",
+    "arabic": "أعشار",
+    "pronunciation": "TENTHS",
+    "level": "P3-P5",
+    "example": "في 0.7 الرقم 7 في خانة الـ tenths."
+  },
+  {
+    "term": "hundredths",
+    "arabic": "أجزاء من مئة",
+    "pronunciation": "HUN-dredths",
+    "level": "P4-P5",
+    "example": "في 0.35 الرقم 5 في خانة الـ hundredths."
+  },
+  {
+    "term": "thousandths",
+    "arabic": "أجزاء من ألف",
+    "pronunciation": "THOW-zandths",
+    "level": "P5-Prep1",
+    "example": "في 0.125 الرقم 5 في خانة الـ thousandths."
+  },
+  {
+    "term": "terminating decimal",
+    "arabic": "كسر عشري منتهي",
+    "pronunciation": "TUR-mi-nay-ting DES-i-mul",
+    "level": "Prep1-Prep2",
+    "example": "الـ 0.25 هو terminating decimal."
+  },
+  {
+    "term": "recurring decimal",
+    "arabic": "كسر عشري دوري",
+    "pronunciation": "ri-KUR-ing DES-i-mul",
+    "level": "Prep1-Prep3",
+    "example": "الـ 1/3 بتساوي 0.333 وهكذا، ده recurring decimal."
+  },
+  {
+    "term": "decimal places",
+    "arabic": "منازل عشرية",
+    "pronunciation": "DES-i-mul PLAY-siz",
+    "level": "P5-Prep2",
+    "example": "قرّب لـ 2 decimal places."
+  },
+  {
+    "term": "significant figures",
+    "arabic": "أرقام معنوية",
+    "pronunciation": "sig-NIF-i-kunt FIG-yerz",
+    "level": "Prep3-Sec1",
+    "example": "الرقم 0.00450 فيه 3 significant figures."
+  },
+  {
+    "term": "approximation",
+    "arabic": "قيمة تقريبية",
+    "pronunciation": "a-prok-si-MAY-shun",
+    "level": "P4-Sec1",
+    "example": "3.14 هي approximation لـ pi."
+  },
+  {
+    "term": "upper bound",
+    "arabic": "الحد الأعلى للقيم الممكنة",
+    "pronunciation": "UP-er BOWND",
+    "level": "Sec1",
+    "example": "لو الطول 5 cm لأقرب cm، الـ upper bound هو 5.5."
+  },
+  {
+    "term": "lower bound",
+    "arabic": "الحد الأدنى",
+    "pronunciation": "LOH-er BOWND",
+    "level": "Sec1",
+    "example": "لو الطول 5 cm لأقرب cm، الـ lower bound هو 4.5."
+  },
+  {
+    "term": "number line",
+    "arabic": "خط الأعداد",
+    "pronunciation": "NUM-ber LINE",
+    "level": "P2-Prep1",
+    "example": "حط minus 2 على الـ number line."
+  },
+  {
+    "term": "ascending order",
+    "arabic": "ترتيب تصاعدي",
+    "pronunciation": "a-SEN-ding OR-der",
+    "level": "P2-P5",
+    "example": "رتب 5 و 2 و 9 ascending: 2 و 5 و 9."
+  },
+  {
+    "term": "descending order",
+    "arabic": "ترتيب تنازلي",
+    "pronunciation": "dih-SEN-ding OR-der",
+    "level": "P2-P5",
+    "example": "رتبهم descending: 9 و 5 و 2."
+  },
+  {
+    "term": "real numbers",
+    "arabic": "الأعداد الحقيقية",
+    "pronunciation": "REEL NUM-berz",
+    "level": "Prep2-Sec3",
+    "example": "الـ square root of 2 هو real number."
+  },
+  {
+    "term": "perfect square",
+    "arabic": "مربع كامل",
+    "pronunciation": "PUR-fekt SKWAIR",
+    "level": "P5-Prep1",
+    "example": "الـ 36 هو perfect square لأنه 6 squared."
+  },
+  {
+    "term": "perfect cube",
+    "arabic": "مكعب كامل",
+    "pronunciation": "PUR-fekt KYOOB",
+    "level": "Prep1",
+    "example": "الـ 27 هو perfect cube لأنه 3 cubed."
+  },
+  {
+    "term": "prime factorisation",
+    "arabic": "التحليل لعوامله الأولية",
+    "pronunciation": "PRIME fak-tor-eye-ZAY-shun",
+    "level": "P5-Prep1",
+    "example": "الـ prime factorisation لـ 12 هو 2 squared times 3."
+  },
+  {
+    "term": "highest common factor (HCF)",
+    "arabic": "العامل المشترك الأكبر",
+    "pronunciation": "HY-est KOM-un FAK-ter",
+    "level": "P5-Prep1",
+    "example": "الـ HCF لـ 12 و 18 هو 6."
+  },
+  {
+    "term": "divisibility rule",
+    "arabic": "قاعدة القسمة",
+    "pronunciation": "di-viz-i-BIL-i-tee ROOL",
+    "level": "P5-Prep1",
+    "example": "لو آخر digit زوجي، الرقم divisible by 2."
+  },
+  {
+    "term": "negative exponent",
+    "arabic": "أس سالب",
+    "pronunciation": "NEG-a-tiv ek-SPOH-nent",
+    "level": "Prep3-Sec1",
+    "example": "الـ 2 to the power of minus 3 يساوي 1/8."
+  },
+  {
+    "term": "zero exponent",
+    "arabic": "أس صفر",
+    "pronunciation": "ZEER-oh ek-SPOH-nent",
+    "level": "Prep3-Sec1",
+    "example": "الـ 5 to the power of 0 equals 1."
+  },
+  {
+    "term": "laws of exponents",
+    "arabic": "قوانين الأسس",
+    "pronunciation": "LAWZ uv ek-SPOH-nents",
+    "level": "Prep3-Sec1",
+    "example": "الـ 2 cubed times 2 squared equals 2 to the power of 5."
+  },
+  {
+    "term": "radical",
+    "arabic": "جذر",
+    "pronunciation": "RAD-i-kul",
+    "level": "Prep2-Sec1",
+    "example": "الـ square root of 5 هو radical."
+  },
+  {
+    "term": "surd",
+    "arabic": "جذر أصم",
+    "pronunciation": "SURD",
+    "level": "Prep3-Sec1",
+    "example": "الـ square root of 2 هو surd."
+  },
+  {
+    "term": "rationalise the denominator",
+    "arabic": "تنطيق المقام",
+    "pronunciation": "RASH-un-uh-lyz",
+    "level": "Sec1",
+    "example": "1 over square root of 2 بتبقى square root of 2 over 2."
+  },
+  {
+    "term": "linear equation",
+    "arabic": "معادلة خطية",
+    "pronunciation": "LIN-ee-ur ih-KWAY-zhun",
+    "level": "Prep1-Prep3",
+    "example": "الـ 2x + 3 equals 11 هي linear equation."
+  },
+  {
+    "term": "quadratic equation",
+    "arabic": "معادلة تربيعية",
+    "pronunciation": "kwod-RAT-ik ih-KWAY-zhun",
+    "level": "Prep3-Sec3",
+    "example": "الـ x squared minus 5x + 6 equals 0 هي quadratic equation."
+  },
+  {
+    "term": "quadratic expression",
+    "arabic": "مقدار تربيعي",
+    "pronunciation": "kwod-RAT-ik ik-SPRESH-un",
+    "level": "Prep3-Sec1",
+    "example": "الـ x squared + 2x + 1 هو quadratic expression."
+  },
+  {
+    "term": "quadratic formula",
+    "arabic": "قانون الحل العام",
+    "pronunciation": "kwod-RAT-ik FOR-myoo-la",
+    "level": "Sec1",
+    "example": "لو factorise صعب نستخدم الـ quadratic formula."
+  },
+  {
+    "term": "discriminant",
+    "arabic": "المميز",
+    "pronunciation": "dis-KRIM-i-nant",
+    "level": "Sec1",
+    "example": "لو الـ discriminant أقل من 0 مفيش real solutions."
+  },
+  {
+    "term": "root of an equation",
+    "arabic": "جذر المعادلة",
+    "pronunciation": "ROOT uv an ih-KWAY-zhun",
+    "level": "Prep3-Sec1",
+    "example": "الـ roots للمعادلة x squared equals 4 هما 2 و minus 2."
+  },
+  {
+    "term": "completing the square",
+    "arabic": "إكمال المربع",
+    "pronunciation": "kum-PLEE-ting dhuh SKWAIR",
+    "level": "Sec1",
+    "example": "نعمل completing the square للـ x squared + 6x."
+  },
+  {
+    "term": "difference of two squares",
+    "arabic": "الفرق بين مربعين",
+    "pronunciation": "DIF-rens uv TOO SKWAIRZ",
+    "level": "Prep3-Sec1",
+    "example": "الـ x squared minus 9 بتبقى x minus 3 times x plus 3."
+  },
+  {
+    "term": "perfect square trinomial",
+    "arabic": "ثلاثي حدود مربع كامل",
+    "pronunciation": "PUR-fekt SKWAIR try-NOH-mee-ul",
+    "level": "Prep3-Sec1",
+    "example": "الـ x squared + 6x + 9 هو perfect square trinomial."
+  },
+  {
+    "term": "trinomial",
+    "arabic": "مقدار ثلاثي الحدود",
+    "pronunciation": "try-NOH-mee-ul",
+    "level": "Prep2-Sec1",
+    "example": "الـ x squared + 2x + 1 هو trinomial."
+  },
+  {
+    "term": "binomial",
+    "arabic": "مقدار ثنائي الحدود",
+    "pronunciation": "by-NOH-mee-ul",
+    "level": "Prep2-Sec1",
+    "example": "الـ x + 3 هو binomial."
+  },
+  {
+    "term": "monomial",
+    "arabic": "حد جبري",
+    "pronunciation": "mon-OH-mee-ul",
+    "level": "Prep2-Sec1",
+    "example": "الـ 5x squared هو monomial."
+  },
+  {
+    "term": "polynomial",
+    "arabic": "كثيرة حدود",
+    "pronunciation": "pol-ee-NOH-mee-ul",
+    "level": "Prep3-Sec3",
+    "example": "الـ x cubed + 2x + 1 هو polynomial."
+  },
+  {
+    "term": "degree of a polynomial",
+    "arabic": "درجة كثيرة الحدود",
+    "pronunciation": "dih-GREE",
+    "level": "Prep3-Sec1",
+    "example": "الـ degree لـ x cubed + x هو 3."
+  },
+  {
+    "term": "leading coefficient",
+    "arabic": "المعامل الرئيسي",
+    "pronunciation": "LEE-ding koh-ih-FISH-unt",
+    "level": "Prep3-Sec1",
+    "example": "في 4x squared + x الـ leading coefficient هو 4."
+  },
+  {
+    "term": "constant term",
+    "arabic": "الحد المطلق",
+    "pronunciation": "KON-stunt TURM",
+    "level": "Prep3-Sec1",
+    "example": "في x squared + 5x + 7 الـ constant term هو 7."
+  },
+  {
+    "term": "remainder theorem",
+    "arabic": "نظرية الباقي",
+    "pronunciation": "ri-MAYN-der THEER-um",
+    "level": "Sec1",
+    "example": "الـ remainder لما نقسم على x minus 2 هو f of 2."
+  },
+  {
+    "term": "factor theorem",
+    "arabic": "نظرية العوامل",
+    "pronunciation": "FAK-ter THEER-um",
+    "level": "Sec1",
+    "example": "لو f of 3 equals 0 يبقى x minus 3 factor."
+  },
+  {
+    "term": "simultaneous equations",
+    "arabic": "معادلات آنية",
+    "pronunciation": "sy-mul-TAY-nee-us ih-KWAY-zhunz",
+    "level": "Prep2-Sec1",
+    "example": "حل الـ simultaneous equations دول لـ x و y."
+  },
+  {
+    "term": "substitution method",
+    "arabic": "طريقة التعويض",
+    "pronunciation": "sub-sti-TOO-shun METH-ud",
+    "level": "Prep2-Sec1",
+    "example": "نحل الـ simultaneous equations بالـ substitution method."
+  },
+  {
+    "term": "elimination method",
+    "arabic": "طريقة الحذف",
+    "pronunciation": "ih-lim-i-NAY-shun METH-ud",
+    "level": "Prep2-Sec1",
+    "example": "بالـ elimination method نجمع المعادلتين ونتخلص من y."
+  },
+  {
+    "term": "subject of a formula",
+    "arabic": "موضوع القانون",
+    "pronunciation": "SUB-jikt uv a FOR-myoo-la",
+    "level": "Prep2-Sec1",
+    "example": "في v equals u + at الـ subject هو v."
+  },
+  {
+    "term": "solution set",
+    "arabic": "مجموعة الحل",
+    "pronunciation": "suh-LOO-shun SET",
+    "level": "Prep1-Sec1",
+    "example": "الـ solution set لـ x greater than 2 هي كل الأعداد بعد 2."
+  },
+  {
+    "term": "interval",
+    "arabic": "فترة",
+    "pronunciation": "IN-ter-vul",
+    "level": "Prep3-Sec1",
+    "example": "الـ interval من 1 to 5 فيه كل الأعداد بينهم."
+  },
+  {
+    "term": "open interval",
+    "arabic": "فترة مفتوحة",
+    "pronunciation": "OH-pun IN-ter-vul",
+    "level": "Sec1",
+    "example": "الـ open interval من 1 to 5 مش فيها 1 و 5."
+  },
+  {
+    "term": "closed interval",
+    "arabic": "فترة مغلقة",
+    "pronunciation": "KLOHZD IN-ter-vul",
+    "level": "Sec1",
+    "example": "الـ closed interval من 1 to 5 فيها 1 و 5."
+  },
+  {
+    "term": "cross multiplication",
+    "arabic": "الضرب التبادلي",
+    "pronunciation": "KROSS mul-ti-pli-KAY-shun",
+    "level": "Prep1-Prep2",
+    "example": "لو x/4 equals 3/6 نعمل cross multiplication."
+  },
+  {
+    "term": "direct proportion",
+    "arabic": "تناسب طردي",
+    "pronunciation": "dih-REKT pruh-POR-shun",
+    "level": "Prep1-Prep3",
+    "example": "لو السعر بيزيد مع الكمية بنفس النسبة، ده direct proportion."
+  },
+  {
+    "term": "inverse proportion",
+    "arabic": "تناسب عكسي",
+    "pronunciation": "IN-vurs pruh-POR-shun",
+    "level": "Prep2-Sec1",
+    "example": "لو السرعة زادت الوقت قل، ده inverse proportion."
+  },
+  {
+    "term": "constant of proportionality",
+    "arabic": "ثابت التناسب",
+    "pronunciation": "KON-stunt uv pruh-por-shun-AL-i-tee",
+    "level": "Prep2-Sec1",
+    "example": "الـ constant of proportionality هنا هو 3."
+  },
+  {
+    "term": "unit rate",
+    "arabic": "معدل الوحدة",
+    "pronunciation": "YOO-nit RAYT",
+    "level": "Prep1-Prep2",
+    "example": "60 km per hour هو unit rate."
+  },
+  {
+    "term": "percentage increase",
+    "arabic": "نسبة الزيادة المئوية",
+    "pronunciation": "per-SEN-tij IN-krees",
+    "level": "Prep1-Prep3",
+    "example": "من 50 لـ 60 الـ percentage increase هو 20 percent."
+  },
+  {
+    "term": "percentage decrease",
+    "arabic": "نسبة النقص المئوية",
+    "pronunciation": "per-SEN-tij DEE-krees",
+    "level": "Prep1-Prep3",
+    "example": "من 80 لـ 60 الـ percentage decrease هو 25 percent."
+  },
+  {
+    "term": "profit",
+    "arabic": "ربح",
+    "pronunciation": "PROF-it",
+    "level": "Prep1-Prep3",
+    "example": "اشتريت بـ 100 وبعت بـ 120، الـ profit هو 20."
+  },
+  {
+    "term": "loss",
+    "arabic": "خسارة",
+    "pronunciation": "LOSS",
+    "level": "Prep1-Prep3",
+    "example": "اشتريت بـ 100 وبعت بـ 90، الـ loss هو 10."
+  },
+  {
+    "term": "discount",
+    "arabic": "خصم",
+    "pronunciation": "DIS-kownt",
+    "level": "Prep1-Prep3",
+    "example": "الـ discount 10 percent على 200 يبقى 20."
+  },
+  {
+    "term": "simple interest",
+    "arabic": "فائدة بسيطة",
+    "pronunciation": "SIM-pul IN-trest",
+    "level": "Prep2-Prep3",
+    "example": "الـ simple interest على 1000 بنسبة 5 percent لمدة سنة هو 50."
+  },
+  {
+    "term": "compound interest",
+    "arabic": "فائدة مركبة",
+    "pronunciation": "KOM-pownd IN-trest",
+    "level": "Sec1-Sec2",
+    "example": "الـ compound interest بتزيد أسرع من simple interest."
+  },
+  {
+    "term": "long division",
+    "arabic": "القسمة المطولة",
+    "pronunciation": "LONG di-VIZH-un",
+    "level": "P4-P5",
+    "example": "نحل 156 divided by 12 بـ long division."
+  },
+  {
+    "term": "carry",
+    "arabic": "الاحتفاظ",
+    "pronunciation": "KARR-ee",
+    "level": "P1-P3",
+    "example": "7 plus 8 equals 15، نكتب 5 ونعمل carry لـ 1."
+  },
+  {
+    "term": "borrow",
+    "arabic": "الاستلاف",
+    "pronunciation": "BOR-oh",
+    "level": "P1-P3",
+    "example": "مش نقدر نطرح 7 من 3 فنعمل borrow."
+  },
+  {
+    "term": "multiplication table",
+    "arabic": "جدول الضرب",
+    "pronunciation": "mul-ti-pli-KAY-shun TAY-bul",
+    "level": "P2-P3",
+    "example": "احفظ multiplication table بتاع 7."
+  },
+  {
+    "term": "commutative property",
+    "arabic": "الخاصية الإبدالية",
+    "pronunciation": "ka-MYOO-ta-tiv PROP-er-tee",
+    "level": "P4-Prep1",
+    "example": "الـ 3 times 5 equals 5 times 3."
+  },
+  {
+    "term": "associative property",
+    "arabic": "الخاصية الدمجية",
+    "pronunciation": "a-SOH-shee-uh-tiv PROP-er-tee",
+    "level": "P4-Prep1",
+    "example": "في 2 plus 3 plus 4 مش فارق نبدأ بأنهي اتنين."
+  },
+  {
+    "term": "distributive property",
+    "arabic": "خاصية التوزيع",
+    "pronunciation": "dis-TRIB-yoo-tiv PROP-er-tee",
+    "level": "P4-Prep2",
+    "example": "الـ 3 times (4 + 5) equals 3 times 4 + 3 times 5."
+  },
+  {
+    "term": "identity element",
+    "arabic": "العنصر المحايد",
+    "pronunciation": "eye-DEN-ti-tee EL-i-ment",
+    "level": "Prep1-Sec1",
+    "example": "الـ identity element للجمع هو 0."
+  },
+  {
+    "term": "additive inverse",
+    "arabic": "المعكوس الجمعي",
+    "pronunciation": "AD-i-tiv IN-vurs",
+    "level": "Prep1-Prep3",
+    "example": "الـ additive inverse لـ 5 هو minus 5."
+  },
+  {
+    "term": "perimeter of a rectangle",
+    "arabic": "محيط المستطيل",
+    "pronunciation": "puh-RIM-i-ter",
+    "level": "P4-Prep1",
+    "example": "لو l equals 5 و w equals 3 يبقى الـ perimeter 16."
+  },
+  {
+    "term": "area of a triangle",
+    "arabic": "مساحة المثلث",
+    "pronunciation": "AIR-ee-uh uv a TRY-ang-ul",
+    "level": "P5-Prep1",
+    "example": "الـ base 6 والـ height 4 يبقى الـ area 12."
+  },
+  {
+    "term": "area of a circle",
+    "arabic": "مساحة الدائرة",
+    "pronunciation": "AIR-ee-uh uv a SUR-kul",
+    "level": "Prep1-Prep2",
+    "example": "لو radius equals 3 يبقى الـ area equals 9 pi."
+  },
+  {
+    "term": "volume of a cuboid",
+    "arabic": "حجم متوازي المستطيلات",
+    "pronunciation": "VOL-yoom uv a KYOO-boyd",
+    "level": "P5-Prep2",
+    "example": "2 times 3 times 4 equals 24 cubic units."
+  },
+  {
+    "term": "surface area",
+    "arabic": "المساحة السطحية",
+    "pronunciation": "SUR-fis AIR-ee-uh",
+    "level": "Prep2-Prep3",
+    "example": "الـ surface area للـ cube هو 6 times side squared."
+  },
+  {
+    "term": "lateral surface area",
+    "arabic": "المساحة الجانبية",
+    "pronunciation": "LAT-er-ul",
+    "level": "Prep2-Prep3",
+    "example": "الـ lateral surface area للـ cylinder هو 2 pi r h."
+  },
+  {
+    "term": "total surface area",
+    "arabic": "المساحة الكلية",
+    "pronunciation": "TOH-tul SUR-fis AIR-ee-uh",
+    "level": "Prep2-Prep3",
+    "example": "احسب الـ total surface area للـ cylinder."
+  },
+  {
+    "term": "cubic centimetre (cm cubed)",
+    "arabic": "سنتيمتر مكعب",
+    "pronunciation": "KYOO-bik SEN-ti-mee-ter",
+    "level": "P5-Prep1",
+    "example": "الـ volume بـ cubic centimetres."
+  },
+  {
+    "term": "square centimetre (cm squared)",
+    "arabic": "سنتيمتر مربع",
+    "pronunciation": "SKWAIR SEN-ti-mee-ter",
+    "level": "P4-Prep1",
+    "example": "الـ area بـ square centimetres."
+  },
+  {
+    "term": "unit conversion",
+    "arabic": "تحويل الوحدات",
+    "pronunciation": "YOO-nit kun-VUR-zhun",
+    "level": "P4-Prep1",
+    "example": "حوّل 2 metres لـ centimetres: 200."
+  },
+  {
+    "term": "millimetre (mm)",
+    "arabic": "مليمتر",
+    "pronunciation": "MIL-i-mee-ter",
+    "level": "P3-Prep1",
+    "example": "10 millimetres equals 1 centimetre."
+  },
+  {
+    "term": "tonne",
+    "arabic": "طن",
+    "pronunciation": "TUN",
+    "level": "P4-Prep1",
+    "example": "1 tonne equals 1000 kilograms."
+  },
+  {
+    "term": "millilitre (mL)",
+    "arabic": "مللتر",
+    "pronunciation": "MIL-i-lee-ter",
+    "level": "P4-Prep1",
+    "example": "1000 millilitres equals 1 litre."
+  },
+  {
+    "term": "average speed",
+    "arabic": "متوسط السرعة",
+    "pronunciation": "AV-rij SPEED",
+    "level": "Prep1-Prep3",
+    "example": "قطعنا 120 km في 2 hours، الـ average speed هو 60 km per hour."
+  },
+  {
+    "term": "acceleration",
+    "arabic": "العجلة",
+    "pronunciation": "ak-sel-er-AY-shun",
+    "level": "Sec1-Sec2",
+    "example": "الـ acceleration هو change in velocity divided by time."
+  },
+  {
+    "term": "velocity",
+    "arabic": "السرعة المتجهة",
+    "pronunciation": "vuh-LOS-i-tee",
+    "level": "Sec1-Sec2",
+    "example": "الـ velocity ليه magnitude و direction."
+  },
+  {
+    "term": "adjacent angles",
+    "arabic": "زاويتان متجاورتان",
+    "pronunciation": "uh-JAY-sunt ANG-gulz",
+    "level": "Prep1-Prep2",
+    "example": "الزاويتين دول adjacent angles."
+  },
+  {
+    "term": "vertically opposite angles",
+    "arabic": "زاويتان متقابلتان بالرأس",
+    "pronunciation": "VUR-ti-kuh-lee OP-uh-zit",
+    "level": "Prep1-Prep2",
+    "example": "الـ vertically opposite angles دايما equal."
+  },
+  {
+    "term": "corresponding angles",
+    "arabic": "زوايا متناظرة",
+    "pronunciation": "kor-ih-SPON-ding",
+    "level": "Prep2-Prep3",
+    "example": "الـ corresponding angles equal لو الخطين parallel."
+  },
+  {
+    "term": "alternate angles",
+    "arabic": "زوايا متبادلة",
+    "pronunciation": "AWL-ter-nit",
+    "level": "Prep2-Prep3",
+    "example": "الـ alternate angles equal لو الخطين parallel."
+  },
+  {
+    "term": "co-interior angles",
+    "arabic": "زوايا داخلية في جهة واحدة",
+    "pronunciation": "koh in-TEER-ee-er",
+    "level": "Prep2-Prep3",
+    "example": "مجموع الـ co-interior angles هو 180 degrees لو الخطين parallel."
+  },
+  {
+    "term": "transversal",
+    "arabic": "مستقيم قاطع",
+    "pronunciation": "trans-VUR-sul",
+    "level": "Prep2-Prep3",
+    "example": "الـ transversal بيقطع الخطين المتوازيين."
+  },
+  {
+    "term": "exterior angle",
+    "arabic": "زاوية خارجية",
+    "pronunciation": "ik-STEER-ee-er ANG-gul",
+    "level": "Prep2-Prep3",
+    "example": "الـ exterior angle في الـ triangle يساوي مجموع الزاويتين الداخليتين البعيدتين."
+  },
+  {
+    "term": "interior angle",
+    "arabic": "زاوية داخلية",
+    "pronunciation": "in-TEER-ee-er ANG-gul",
+    "level": "Prep2-Prep3",
+    "example": "مجموع الـ interior angles في الـ triangle هو 180 degrees."
+  },
+  {
+    "term": "angle bisector",
+    "arabic": "منصف الزاوية",
+    "pronunciation": "ANG-gul BY-sek-ter",
+    "level": "Prep2-Prep3",
+    "example": "الـ angle bisector بيقسم 80 degrees لـ 40 و 40."
+  },
+  {
+    "term": "perpendicular bisector",
+    "arabic": "محور القطعة المستقيمة",
+    "pronunciation": "pur-pen-DIK-yoo-ler BY-sek-ter",
+    "level": "Prep2-Prep3",
+    "example": "أي نقطة على الـ perpendicular bisector بعدها واحد عن طرفي الـ segment."
+  },
+  {
+    "term": "midpoint",
+    "arabic": "نقطة المنتصف",
+    "pronunciation": "MID-point",
+    "level": "Prep1-Prep3",
+    "example": "الـ midpoint بين 2 و 8 هو 5."
+  },
+  {
+    "term": "median of a triangle",
+    "arabic": "متوسط المثلث",
+    "pronunciation": "MEE-dee-un",
+    "level": "Prep3-Sec1",
+    "example": "الـ median بيوصل vertex بـ midpoint الضلع المقابل."
+  },
+  {
+    "term": "altitude",
+    "arabic": "ارتفاع المثلث",
+    "pronunciation": "AL-ti-tood",
+    "level": "Prep1-Prep3",
+    "example": "الـ altitude عمودي على الـ base."
+  },
+  {
+    "term": "centroid",
+    "arabic": "نقطة تلاقي المتوسطات",
+    "pronunciation": "SEN-troyd",
+    "level": "Sec1",
+    "example": "الـ centroid بيقسم الـ median بنسبة 2 to 1."
+  },
+  {
+    "term": "circumcircle",
+    "arabic": "الدائرة المارة برؤوس المثلث",
+    "pronunciation": "SUR-kum-sur-kul",
+    "level": "Prep3-Sec1",
+    "example": "الـ circumcircle بتمر بالـ vertices الثلاثة."
+  },
+  {
+    "term": "incircle",
+    "arabic": "الدائرة الداخلة للمثلث",
+    "pronunciation": "IN-sur-kul",
+    "level": "Sec1",
+    "example": "الـ incircle بتلمس الأضلاع."
+  },
+  {
+    "term": "congruent triangles",
+    "arabic": "مثلثات متطابقة",
+    "pronunciation": "KONG-roo-unt",
+    "level": "Prep2-Prep3",
+    "example": "الـ triangles دول congruent."
+  },
+  {
+    "term": "SSS",
+    "arabic": "حالة تطابق ثلاثة أضلاع",
+    "pronunciation": "ES ES ES",
+    "level": "Prep2-Prep3",
+    "example": "بالـ SSS المثلثين congruent."
+  },
+  {
+    "term": "SAS",
+    "arabic": "حالة تطابق ضلعين والزاوية المحصورة",
+    "pronunciation": "ES AY ES",
+    "level": "Prep2-Prep3",
+    "example": "بالـ SAS المثلثين congruent."
+  },
+  {
+    "term": "ASA",
+    "arabic": "حالة تطابق زاويتين والضلع المحصور",
+    "pronunciation": "AY ES AY",
+    "level": "Prep2-Prep3",
+    "example": "بالـ ASA المثلثين congruent."
+  },
+  {
+    "term": "RHS",
+    "arabic": "حالة تطابق الوتر وضلع",
+    "pronunciation": "AR AYCH ES",
+    "level": "Prep2-Prep3",
+    "example": "بالـ RHS المثلثين congruent."
+  },
+  {
+    "term": "similar triangles",
+    "arabic": "مثلثات متشابهة",
+    "pronunciation": "SIM-i-ler",
+    "level": "Prep3-Sec1",
+    "example": "الـ similar triangles ليهم scale factor."
+  },
+  {
+    "term": "scale factor",
+    "arabic": "معامل التكبير",
+    "pronunciation": "SKAYL FAK-ter",
+    "level": "Prep3-Sec1",
+    "example": "لو الـ scale factor هو 2 كل الأطوال بتضرب في 2."
+  },
+  {
+    "term": "enlargement",
+    "arabic": "تكبير",
+    "pronunciation": "in-LARJ-ment",
+    "level": "Prep3-Sec1",
+    "example": "الـ enlargement بـ scale factor 3."
+  },
+  {
+    "term": "pentagon",
+    "arabic": "شكل خماسي",
+    "pronunciation": "PEN-ta-gon",
+    "level": "P3-Prep2",
+    "example": "الـ pentagon فيه 5 sides."
+  },
+  {
+    "term": "hexagon",
+    "arabic": "شكل سداسي",
+    "pronunciation": "HEK-sa-gon",
+    "level": "P3-Prep2",
+    "example": "الـ hexagon فيه 6 sides."
+  },
+  {
+    "term": "octagon",
+    "arabic": "شكل ثماني",
+    "pronunciation": "OK-ta-gon",
+    "level": "P3-Prep2",
+    "example": "الـ octagon فيه 8 sides."
+  },
+  {
+    "term": "regular polygon",
+    "arabic": "مضلع منتظم",
+    "pronunciation": "REG-yoo-ler POL-ee-gon",
+    "level": "Prep2-Prep3",
+    "example": "الـ square هو regular polygon."
+  },
+  {
+    "term": "kite",
+    "arabic": "شكل الطائرة الورقية",
+    "pronunciation": "KITE",
+    "level": "Prep2-Prep3",
+    "example": "الـ diagonals في الـ kite متعامدة."
+  },
+  {
+    "term": "diagonal",
+    "arabic": "قطر",
+    "pronunciation": "dy-AG-uh-nul",
+    "level": "P4-Prep2",
+    "example": "الـ rectangle له 2 diagonals."
+  },
+  {
+    "term": "chord",
+    "arabic": "وتر الدائرة",
+    "pronunciation": "KORD",
+    "level": "Prep2-Prep3",
+    "example": "الـ diameter هو أطول chord."
+  },
+  {
+    "term": "arc",
+    "arabic": "قوس",
+    "pronunciation": "ARK",
+    "level": "Prep2-Prep3",
+    "example": "الـ arc بين نقطتين على الـ circle."
+  },
+  {
+    "term": "sector",
+    "arabic": "قطاع دائري",
+    "pronunciation": "SEK-ter",
+    "level": "Prep2-Prep3",
+    "example": "الـ sector زي slice البيتزا."
+  },
+  {
+    "term": "segment of a circle",
+    "arabic": "قطعة دائرية",
+    "pronunciation": "SEG-ment",
+    "level": "Prep3-Sec1",
+    "example": "الـ segment بين chord و arc."
+  },
+  {
+    "term": "tangent to a circle",
+    "arabic": "مماس الدائرة",
+    "pronunciation": "TAN-jent",
+    "level": "Prep3-Sec1",
+    "example": "الـ tangent عمودي على الـ radius."
+  },
+  {
+    "term": "central angle",
+    "arabic": "زاوية مركزية",
+    "pronunciation": "SEN-trul ANG-gul",
+    "level": "Prep3-Sec1",
+    "example": "الـ central angle ضعف الـ inscribed angle على نفس الـ arc."
+  },
+  {
+    "term": "inscribed angle",
+    "arabic": "زاوية محيطية",
+    "pronunciation": "in-SKRY-bd ANG-gul",
+    "level": "Prep3-Sec1",
+    "example": "الـ inscribed angle نص الـ central angle."
+  },
+  {
+    "term": "cyclic quadrilateral",
+    "arabic": "شكل رباعي دائري",
+    "pronunciation": "SY-klik kwod-ri-LAT-er-ul",
+    "level": "Prep3-Sec1",
+    "example": "الزاويتين المتقابلتين في الـ cyclic quadrilateral مجموعهم 180."
+  },
+  {
+    "term": "Pythagorean triple",
+    "arabic": "ثلاثية فيثاغورس",
+    "pronunciation": "pih-thag-uh-REE-un TRIP-ul",
+    "level": "Prep2-Prep3",
+    "example": "الـ 3 and 4 and 5 هي Pythagorean triple."
+  },
+  {
+    "term": "pyramid",
+    "arabic": "هرم",
+    "pronunciation": "PIR-uh-mid",
+    "level": "Prep2-Sec1",
+    "example": "الـ pyramid له base و apex."
+  },
+  {
+    "term": "prism",
+    "arabic": "منشور",
+    "pronunciation": "PRIZ-um",
+    "level": "Prep2-Sec1",
+    "example": "الـ triangular prism قاعدته triangle."
+  },
+  {
+    "term": "net",
+    "arabic": "شكل مفرود",
+    "pronunciation": "NET",
+    "level": "P4-Prep2",
+    "example": "الـ net للـ cube فيه 6 squares."
+  },
+  {
+    "term": "locus",
+    "arabic": "المحل الهندسي",
+    "pronunciation": "LOH-kus",
+    "level": "Sec1",
+    "example": "الـ locus للنقاط اللي بعدها 3 من نقطة هو circle."
+  },
+  {
+    "term": "tessellation",
+    "arabic": "تبليط",
+    "pronunciation": "tes-uh-LAY-shun",
+    "level": "Prep1-Prep3",
+    "example": "الـ hexagons ممكن تعمل tessellation."
+  },
+  {
+    "term": "volume of a sphere",
+    "arabic": "حجم الكرة",
+    "pronunciation": "VOL-yoom uv a SFEER",
+    "level": "Sec1",
+    "example": "الـ volume لكرة radius 3 هو 36 pi."
+  },
+  {
+    "term": "surface area of a sphere",
+    "arabic": "مساحة سطح الكرة",
+    "pronunciation": "SUR-fis AIR-ee-uh uv a SFEER",
+    "level": "Sec1",
+    "example": "الـ radius 3 يبقى surface area هو 36 pi."
+  },
+  {
+    "term": "volume of a cone",
+    "arabic": "حجم المخروط",
+    "pronunciation": "VOL-yoom uv a KOHN",
+    "level": "Sec1",
+    "example": "الـ volume للـ cone هو one third pi r squared h."
+  },
+  {
+    "term": "volume of a prism",
+    "arabic": "حجم المنشور",
+    "pronunciation": "VOL-yoom uv a PRIZ-um",
+    "level": "Prep3-Sec1",
+    "example": "الـ volume هو base area times height."
+  },
+  {
+    "term": "radian",
+    "arabic": "راديان",
+    "pronunciation": "RAY-dee-un",
+    "level": "Sec1",
+    "example": "الـ pi radians equals 180 degrees."
+  },
+  {
+    "term": "sine",
+    "arabic": "جا (جيب الزاوية)",
+    "pronunciation": "SYNE",
+    "level": "Prep3-Sec1",
+    "example": "الـ sine of 30 degrees equals 1/2."
+  },
+  {
+    "term": "cosine",
+    "arabic": "جتا (جيب تمام الزاوية)",
+    "pronunciation": "KOH-syne",
+    "level": "Prep3-Sec1",
+    "example": "الـ cosine of 60 degrees equals 1/2."
+  },
+  {
+    "term": "tangent (trigonometry)",
+    "arabic": "ظا (ظل الزاوية)",
+    "pronunciation": "TAN-jent",
+    "level": "Prep3-Sec1",
+    "example": "الـ tangent of 45 degrees equals 1."
+  },
+  {
+    "term": "opposite side",
+    "arabic": "الضلع المقابل",
+    "pronunciation": "OP-uh-zit SYDE",
+    "level": "Prep3-Sec1",
+    "example": "الـ opposite side للزاوية theta."
+  },
+  {
+    "term": "adjacent side",
+    "arabic": "الضلع المجاور",
+    "pronunciation": "uh-JAY-sunt SYDE",
+    "level": "Prep3-Sec1",
+    "example": "الـ adjacent side جنب الزاوية."
+  },
+  {
+    "term": "cosecant",
+    "arabic": "قتا (قاطع تمام الزاوية)",
+    "pronunciation": "koh-SEE-kant",
+    "level": "Sec1-Sec2",
+    "example": "الـ cosecant equals 1 over sine."
+  },
+  {
+    "term": "secant",
+    "arabic": "قا (قاطع الزاوية)",
+    "pronunciation": "SEE-kant",
+    "level": "Sec1-Sec2",
+    "example": "الـ secant equals 1 over cosine."
+  },
+  {
+    "term": "cotangent",
+    "arabic": "ظتا (ظل تمام الزاوية)",
+    "pronunciation": "KOH-tan-jent",
+    "level": "Sec1-Sec2",
+    "example": "الـ cotangent equals 1 over tangent."
+  },
+  {
+    "term": "angle of elevation",
+    "arabic": "زاوية الارتفاع",
+    "pronunciation": "EL-uh-vay-shun",
+    "level": "Prep3-Sec1",
+    "example": "الـ angle of elevation للقمة 30 degrees."
+  },
+  {
+    "term": "angle of depression",
+    "arabic": "زاوية الانخفاض",
+    "pronunciation": "dih-PRESH-un",
+    "level": "Prep3-Sec1",
+    "example": "الـ angle of depression للسفينة 20 degrees."
+  },
+  {
+    "term": "trigonometric identity",
+    "arabic": "متطابقة مثلثية",
+    "pronunciation": "trig-uh-nuh-MET-rik eye-DEN-ti-tee",
+    "level": "Sec1-Sec2",
+    "example": "الـ sine squared x plus cosine squared x equals 1."
+  },
+  {
+    "term": "unit circle",
+    "arabic": "دائرة الوحدة",
+    "pronunciation": "YOO-nit SUR-kul",
+    "level": "Sec1-Sec2",
+    "example": "على الـ unit circle الـ cosine هو الـ x coordinate."
+  },
+  {
+    "term": "period of a function",
+    "arabic": "دورة الدالة",
+    "pronunciation": "PEER-ee-ud",
+    "level": "Sec1-Sec2",
+    "example": "الـ period للـ sine هو 2 pi."
+  },
+  {
+    "term": "amplitude",
+    "arabic": "السعة",
+    "pronunciation": "AM-pli-tood",
+    "level": "Sec1-Sec2",
+    "example": "الـ amplitude لـ 3 sine x هو 3."
+  },
+  {
+    "term": "law of sines",
+    "arabic": "قانون الجيب",
+    "pronunciation": "LAW uv SYNZ",
+    "level": "Sec1-Sec2",
+    "example": "نستخدم الـ law of sines."
+  },
+  {
+    "term": "law of cosines",
+    "arabic": "قانون جيب التمام",
+    "pronunciation": "LAW uv KOH-synz",
+    "level": "Sec1-Sec2",
+    "example": "نستخدم الـ law of cosines لما نعرف ضلعين والزاوية بينهم."
+  },
+  {
+    "term": "Cartesian plane",
+    "arabic": "المستوى الإحداثي",
+    "pronunciation": "kar-TEE-zhun PLAYN",
+    "level": "Prep1-Prep3",
+    "example": "حط النقطة 3 and 4 على الـ Cartesian plane."
+  },
+  {
+    "term": "ordered pair",
+    "arabic": "زوج مرتب",
+    "pronunciation": "OR-derd PAIR",
+    "level": "Prep1-Prep3",
+    "example": "الـ ordered pair 2 and 5."
+  },
+  {
+    "term": "quadrant",
+    "arabic": "ربع",
+    "pronunciation": "KWOD-runt",
+    "level": "Prep1-Prep3",
+    "example": "النقطة موجبة x و y في الـ first quadrant."
+  },
+  {
+    "term": "x-coordinate",
+    "arabic": "الإحداثي السيني",
+    "pronunciation": "EKS koh-OR-di-nit",
+    "level": "Prep1-Prep3",
+    "example": "في (3, 4) الـ x-coordinate هو 3."
+  },
+  {
+    "term": "y-coordinate",
+    "arabic": "الإحداثي الصادي",
+    "pronunciation": "WHY koh-OR-di-nit",
+    "level": "Prep1-Prep3",
+    "example": "في (3, 4) الـ y-coordinate هو 4."
+  },
+  {
+    "term": "gradient",
+    "arabic": "ميل الخط",
+    "pronunciation": "GRAY-dee-unt",
+    "level": "Prep2-Sec1",
+    "example": "الـ gradient بين النقطتين هو 2."
+  },
+  {
+    "term": "y-intercept",
+    "arabic": "الجزء المقطوع من محور الصادات",
+    "pronunciation": "WHY IN-ter-sept",
+    "level": "Prep2-Sec1",
+    "example": "في y equals 2x + 3 الـ y-intercept هو 3."
+  },
+  {
+    "term": "x-intercept",
+    "arabic": "الجزء المقطوع من محور السينات",
+    "pronunciation": "EKS IN-ter-sept",
+    "level": "Prep2-Sec1",
+    "example": "الـ x-intercept لما y equals 0."
+  },
+  {
+    "term": "equation of a line",
+    "arabic": "معادلة الخط المستقيم",
+    "pronunciation": "ih-KWAY-zhun uv a LYNE",
+    "level": "Prep2-Sec1",
+    "example": "الـ equation of a line هي y equals 2x plus 1."
+  },
+  {
+    "term": "distance formula",
+    "arabic": "قانون المسافة",
+    "pronunciation": "DIS-tuns FOR-myoo-la",
+    "level": "Prep3-Sec1",
+    "example": "نستخدم الـ distance formula."
+  },
+  {
+    "term": "midpoint formula",
+    "arabic": "قانون نقطة المنتصف",
+    "pronunciation": "MID-point FOR-myoo-la",
+    "level": "Prep3-Sec1",
+    "example": "الـ midpoint formula بتجمع وتقسم على 2."
+  },
+  {
+    "term": "perpendicular gradients",
+    "arabic": "ميول الخطوط المتعامدة",
+    "pronunciation": "pur-pen-DIK-yoo-ler GRAY-dee-unts",
+    "level": "Sec1",
+    "example": "الـ gradients 2 و minus 1/2 للخطين perpendicular."
+  },
+  {
+    "term": "vertical line",
+    "arabic": "خط رأسي",
+    "pronunciation": "VUR-ti-kul LYNE",
+    "level": "Prep1-Prep3",
+    "example": "الـ x equals 3 هو vertical line."
+  },
+  {
+    "term": "horizontal line",
+    "arabic": "خط أفقي",
+    "pronunciation": "hor-i-ZON-tul LYNE",
+    "level": "Prep1-Prep3",
+    "example": "الـ y equals 2 هو horizontal line."
+  },
+  {
+    "term": "quadratic function",
+    "arabic": "دالة تربيعية",
+    "pronunciation": "kwod-RAT-ik FUNK-shun",
+    "level": "Prep3-Sec1",
+    "example": "الـ f of x equals x squared هو quadratic function."
+  },
+  {
+    "term": "parabola",
+    "arabic": "قطع مكافئ",
+    "pronunciation": "puh-RAB-uh-luh",
+    "level": "Prep3-Sec1",
+    "example": "الـ graph بتاع x squared هو parabola."
+  },
+  {
+    "term": "vertex of a parabola",
+    "arabic": "رأس القطع المكافئ",
+    "pronunciation": "VUR-teks",
+    "level": "Prep3-Sec1",
+    "example": "الـ vertex لـ x squared هو (0, 0)."
+  },
+  {
+    "term": "axis of symmetry",
+    "arabic": "محور التماثل",
+    "pronunciation": "AK-sis uv SIM-i-tree",
+    "level": "Prep3-Sec1",
+    "example": "الـ axis of symmetry لـ x squared هو x equals 0."
+  },
+  {
+    "term": "maximum value",
+    "arabic": "قيمة عظمى",
+    "pronunciation": "MAK-si-mum VAL-yoo",
+    "level": "Prep3-Sec1",
+    "example": "الـ maximum value لـ minus x squared هو 0."
+  },
+  {
+    "term": "minimum value",
+    "arabic": "قيمة صغرى",
+    "pronunciation": "MIN-i-mum VAL-yoo",
+    "level": "Prep3-Sec1",
+    "example": "الـ minimum value لـ x squared هو 0."
+  },
+  {
+    "term": "domain",
+    "arabic": "مجال الدالة",
+    "pronunciation": "doh-MAYN",
+    "level": "Sec1",
+    "example": "الـ domain لـ square root of x هو x greater than or equal to 0."
+  },
+  {
+    "term": "range of a function",
+    "arabic": "مدى الدالة",
+    "pronunciation": "RAYNJ uv a FUNK-shun",
+    "level": "Sec1",
+    "example": "الـ range لـ x squared هو y greater than or equal to 0."
+  },
+  {
+    "term": "codomain",
+    "arabic": "المجال المقابل",
+    "pronunciation": "koh-doh-MAYN",
+    "level": "Sec1",
+    "example": "الـ codomain ممكن يبقى real numbers."
+  },
+  {
+    "term": "one-to-one function",
+    "arabic": "دالة متباينة",
+    "pronunciation": "WUN to WUN",
+    "level": "Sec1-Sec2",
+    "example": "الـ f of x equals 2x هي one-to-one."
+  },
+  {
+    "term": "inverse function",
+    "arabic": "الدالة العكسية",
+    "pronunciation": "IN-vurs FUNK-shun",
+    "level": "Sec1-Sec2",
+    "example": "الـ inverse لـ f of x equals x + 2 هو x minus 2."
+  },
+  {
+    "term": "composite function",
+    "arabic": "دالة مركبة",
+    "pronunciation": "kum-POZ-it FUNK-shun",
+    "level": "Sec1-Sec2",
+    "example": "الـ f of g of x هو composite function."
+  },
+  {
+    "term": "independent variable",
+    "arabic": "متغير مستقل",
+    "pronunciation": "in-di-PEN-dent VAIR-ee-uh-bul",
+    "level": "Prep2-Sec1",
+    "example": "في y equals 2x الـ independent variable هو x."
+  },
+  {
+    "term": "dependent variable",
+    "arabic": "متغير تابع",
+    "pronunciation": "dih-PEN-dent VAIR-ee-uh-bul",
+    "level": "Prep2-Sec1",
+    "example": "في y equals 2x الـ dependent variable هو y."
+  },
+  {
+    "term": "increasing function",
+    "arabic": "دالة متزايدة",
+    "pronunciation": "in-KREE-sing FUNK-shun",
+    "level": "Sec1-Sec2",
+    "example": "الـ 2x هي increasing function."
+  },
+  {
+    "term": "decreasing function",
+    "arabic": "دالة متناقصة",
+    "pronunciation": "dih-KREE-sing FUNK-shun",
+    "level": "Sec1-Sec2",
+    "example": "الـ minus 2x هي decreasing function."
+  },
+  {
+    "term": "exponential function",
+    "arabic": "دالة أسية",
+    "pronunciation": "eks-puh-NEN-shul FUNK-shun",
+    "level": "Sec1-Sec2",
+    "example": "الـ 2 to the power of x هي exponential function."
+  },
+  {
+    "term": "logarithm",
+    "arabic": "اللوغاريتم",
+    "pronunciation": "LOG-uh-rith-um",
+    "level": "Sec1-Sec2",
+    "example": "الـ log base 2 of 8 equals 3."
+  },
+  {
+    "term": "natural logarithm",
+    "arabic": "اللوغاريتم الطبيعي",
+    "pronunciation": "NACH-ur-ul LOG-uh-rith-um",
+    "level": "Sec2-Sec3",
+    "example": "الـ ln of e equals 1."
+  },
+  {
+    "term": "Euler's number (e)",
+    "arabic": "العدد النيبيري",
+    "pronunciation": "OY-lerz NUM-ber",
+    "level": "Sec2-Sec3",
+    "example": "الـ e قيمته تقريبا 2.718."
+  },
+  {
+    "term": "arithmetic sequence",
+    "arabic": "متتالية حسابية",
+    "pronunciation": "a-rith-MET-ik SEE-kwuns",
+    "level": "Prep3-Sec2",
+    "example": "الـ 3 and 7 and 11 هي arithmetic sequence."
+  },
+  {
+    "term": "common difference",
+    "arabic": "أساس المتتالية الحسابية",
+    "pronunciation": "KOM-un DIF-rens",
+    "level": "Prep3-Sec2",
+    "example": "الـ common difference هنا 4."
+  },
+  {
+    "term": "geometric sequence",
+    "arabic": "متتالية هندسية",
+    "pronunciation": "jee-uh-MET-rik SEE-kwuns",
+    "level": "Sec1-Sec2",
+    "example": "الـ 2 and 6 and 18 هي geometric sequence."
+  },
+  {
+    "term": "common ratio",
+    "arabic": "أساس المتتالية الهندسية",
+    "pronunciation": "KOM-un RAY-shoh",
+    "level": "Sec1-Sec2",
+    "example": "الـ common ratio هنا 3."
+  },
+  {
+    "term": "nth term",
+    "arabic": "الحد العام",
+    "pronunciation": "EN-th TURM",
+    "level": "Prep3-Sec2",
+    "example": "الـ nth term هو 2n + 1."
+  },
+  {
+    "term": "series",
+    "arabic": "متسلسلة",
+    "pronunciation": "SEER-eez",
+    "level": "Sec1-Sec2",
+    "example": "الـ series هي 1 + 2 + 3 + 4."
+  },
+  {
+    "term": "sigma notation",
+    "arabic": "رمز المجموع",
+    "pronunciation": "SIG-muh noh-TAY-shun",
+    "level": "Sec1-Sec2",
+    "example": "الـ sigma notation بتختصر الجمع."
+  },
+  {
+    "term": "convergent sequence",
+    "arabic": "متتالية متقاربة",
+    "pronunciation": "kun-VUR-jent",
+    "level": "Sec3",
+    "example": "الـ sequence 1 over n بتبقى convergent."
+  },
+  {
+    "term": "factorial",
+    "arabic": "مضروب",
+    "pronunciation": "fak-TOR-ee-ul",
+    "level": "Sec1-Sec3",
+    "example": "الـ 5 factorial equals 120."
+  },
+  {
+    "term": "permutation",
+    "arabic": "تباديل",
+    "pronunciation": "pur-myoo-TAY-shun",
+    "level": "Sec1-Sec3",
+    "example": "عدد الـ permutations لـ 3 elements هو 6."
+  },
+  {
+    "term": "combination",
+    "arabic": "توافيق",
+    "pronunciation": "kom-bi-NAY-shun",
+    "level": "Sec1-Sec3",
+    "example": "الـ combinations لاختيار 2 من 4 هي 6."
+  },
+  {
+    "term": "sample space",
+    "arabic": "فضاء العينة",
+    "pronunciation": "SAM-pul SPAYS",
+    "level": "Prep2-Sec3",
+    "example": "الـ sample space للعملة هو heads و tails."
+  },
+  {
+    "term": "outcome",
+    "arabic": "ناتج التجربة",
+    "pronunciation": "OWT-kum",
+    "level": "Prep1-Prep3",
+    "example": "الـ outcome هو heads."
+  },
+  {
+    "term": "event",
+    "arabic": "حدث",
+    "pronunciation": "ih-VENT",
+    "level": "Prep1-Sec3",
+    "example": "الـ event هو ظهور even number."
+  },
+  {
+    "term": "sure event",
+    "arabic": "حدث مؤكد",
+    "pronunciation": "SHOOR ih-VENT",
+    "level": "Prep1-Prep3",
+    "example": "ظهور رقم من 1 to 6 هو sure event."
+  },
+  {
+    "term": "impossible event",
+    "arabic": "حدث مستحيل",
+    "pronunciation": "im-POS-i-bul ih-VENT",
+    "level": "Prep1-Prep3",
+    "example": "ظهور 7 على الـ dice العادي هو impossible event."
+  },
+  {
+    "term": "complementary event",
+    "arabic": "الحدث المكمل",
+    "pronunciation": "kom-pli-MEN-tuh-ree ih-VENT",
+    "level": "Prep3-Sec2",
+    "example": "الـ P of not A equals 1 minus P of A."
+  },
+  {
+    "term": "mutually exclusive events",
+    "arabic": "أحداث متنافية",
+    "pronunciation": "MYOO-choo-uh-lee ik-SKLOO-siv",
+    "level": "Sec1-Sec3",
+    "example": "ظهور 2 و ظهور 3 على نفس الرمية mutually exclusive."
+  },
+  {
+    "term": "independent events",
+    "arabic": "أحداث مستقلة",
+    "pronunciation": "in-di-PEN-dent ih-VENTS",
+    "level": "Sec1-Sec3",
+    "example": "رمي عملتين independent events."
+  },
+  {
+    "term": "conditional probability",
+    "arabic": "الاحتمال الشرطي",
+    "pronunciation": "kun-DISH-un-ul prob-uh-BIL-i-tee",
+    "level": "Sec2-Sec3",
+    "example": "ده conditional probability."
+  },
+  {
+    "term": "tree diagram",
+    "arabic": "مخطط الشجرة",
+    "pronunciation": "TREE DY-uh-gram",
+    "level": "Prep3-Sec2",
+    "example": "ارسم tree diagram للعملتين."
+  },
+  {
+    "term": "experimental probability",
+    "arabic": "احتمال تجريبي",
+    "pronunciation": "ik-sper-i-MEN-tul prob-uh-BIL-i-tee",
+    "level": "Prep2-Sec1",
+    "example": "طلع heads 6 مرات من 10 tosses، يبقى الـ experimental probability هو 0.6."
+  },
+  {
+    "term": "theoretical probability",
+    "arabic": "احتمال نظري",
+    "pronunciation": "thee-uh-RET-i-kul prob-uh-BIL-i-tee",
+    "level": "Prep2-Sec1",
+    "example": "الـ theoretical probability للـ heads هو 1/2."
+  },
+  {
+    "term": "random variable",
+    "arabic": "متغير عشوائي",
+    "pronunciation": "RAN-dum VAIR-ee-uh-bul",
+    "level": "Sec3",
+    "example": "عدد الـ heads هو random variable."
+  },
+  {
+    "term": "expected value",
+    "arabic": "القيمة المتوقعة",
+    "pronunciation": "ik-SPEK-tid VAL-yoo",
+    "level": "Sec3",
+    "example": "الـ expected value لرمي dice عادي هو 3.5."
+  },
+  {
+    "term": "normal distribution",
+    "arabic": "التوزيع الطبيعي",
+    "pronunciation": "NOR-mul dis-tri-BYOO-shun",
+    "level": "Sec3",
+    "example": "الـ normal distribution شكلها زي الجرس."
+  },
+  {
+    "term": "standard deviation",
+    "arabic": "الانحراف المعياري",
+    "pronunciation": "STAN-derd dee-vee-AY-shun",
+    "level": "Sec2-Sec3",
+    "example": "الـ standard deviation الصغير يعني الداتا متقاربة."
+  },
+  {
+    "term": "variance",
+    "arabic": "التباين",
+    "pronunciation": "VAIR-ee-uns",
+    "level": "Sec2-Sec3",
+    "example": "الـ variance هو الـ standard deviation squared."
+  },
+  {
+    "term": "quartile",
+    "arabic": "ربيع",
+    "pronunciation": "KWOR-tyle",
+    "level": "Prep3-Sec2",
+    "example": "الـ Q1 و Q2 و Q3 هم quartiles."
+  },
+  {
+    "term": "interquartile range (IQR)",
+    "arabic": "المدى الربيعي",
+    "pronunciation": "in-ter-KWOR-tyle RAYNJ",
+    "level": "Prep3-Sec2",
+    "example": "الـ IQR equals Q3 minus Q1."
+  },
+  {
+    "term": "box plot",
+    "arabic": "الصندوق ذو الشعيرتين",
+    "pronunciation": "BOKS PLOT",
+    "level": "Prep3-Sec2",
+    "example": "الـ box plot بيوضح الـ median."
+  },
+  {
+    "term": "histogram",
+    "arabic": "المدرج التكراري",
+    "pronunciation": "HIS-tuh-gram",
+    "level": "Prep1-Sec2",
+    "example": "ارسم histogram للـ data."
+  },
+  {
+    "term": "frequency table",
+    "arabic": "جدول تكراري",
+    "pronunciation": "FREE-kwen-see TAY-bul",
+    "level": "P4-Prep2",
+    "example": "الـ frequency table بتعد التكرار."
+  },
+  {
+    "term": "cumulative frequency",
+    "arabic": "التكرار المتجمع",
+    "pronunciation": "KYOO-myoo-luh-tiv FREE-kwen-see",
+    "level": "Prep3-Sec2",
+    "example": "الـ cumulative frequency بيوصل لآخر total."
+  },
+  {
+    "term": "class interval",
+    "arabic": "فئة",
+    "pronunciation": "KLAS IN-ter-vul",
+    "level": "Prep1-Sec2",
+    "example": "الـ class interval هو 10 to 20."
+  },
+  {
+    "term": "outlier",
+    "arabic": "قيمة شاذة",
+    "pronunciation": "OWT-ly-er",
+    "level": "Prep3-Sec2",
+    "example": "الـ 100 وسط 5 و 6 و 7 هو outlier."
+  },
+  {
+    "term": "scatter plot",
+    "arabic": "شكل الانتشار",
+    "pronunciation": "SKAT-er PLOT",
+    "level": "Prep3-Sec2",
+    "example": "الـ scatter plot بيوضح الـ correlation."
+  },
+  {
+    "term": "correlation",
+    "arabic": "الارتباط",
+    "pronunciation": "kor-uh-LAY-shun",
+    "level": "Prep3-Sec2",
+    "example": "الـ correlation ممكن يبقى positive."
+  },
+  {
+    "term": "line of best fit",
+    "arabic": "خط الانحدار",
+    "pronunciation": "LYNE uv BEST FIT",
+    "level": "Prep3-Sec2",
+    "example": "ارسم line of best fit."
+  },
+  {
+    "term": "sample",
+    "arabic": "عينة",
+    "pronunciation": "SAM-pul",
+    "level": "Prep3-Sec2",
+    "example": "اخترنا sample من 50 student."
+  },
+  {
+    "term": "population",
+    "arabic": "مجتمع الدراسة",
+    "pronunciation": "pop-yoo-LAY-shun",
+    "level": "Sec2-Sec3",
+    "example": "الـ population هو كل الطلاب."
+  },
+  {
+    "term": "modal class",
+    "arabic": "الفئة المنوالية",
+    "pronunciation": "MOH-dul KLAS",
+    "level": "Prep3-Sec2",
+    "example": "الـ modal class هي 10 to 20."
+  },
+  {
+    "term": "weighted mean",
+    "arabic": "المتوسط الموزون",
+    "pronunciation": "WAY-tid MEEN",
+    "level": "Sec2",
+    "example": "الـ weighted mean بيدي weights مختلفة."
+  },
+  {
+    "term": "set notation",
+    "arabic": "رموز المجموعات",
+    "pronunciation": "SET noh-TAY-shun",
+    "level": "Prep1-Sec1",
+    "example": "الـ set A equals {1, 2, 3}."
+  },
+  {
+    "term": "subset",
+    "arabic": "مجموعة جزئية",
+    "pronunciation": "SUB-set",
+    "level": "Prep1-Sec1",
+    "example": "الـ {1, 2} هي subset من {1, 2, 3}."
+  },
+  {
+    "term": "universal set",
+    "arabic": "المجموعة الشاملة",
+    "pronunciation": "yoo-ni-VUR-sul SET",
+    "level": "Prep1-Sec1",
+    "example": "الـ universal set هي كل الأعداد المطلوبة."
+  },
+  {
+    "term": "complement of a set",
+    "arabic": "متممة المجموعة",
+    "pronunciation": "KOM-pli-ment",
+    "level": "Prep1-Sec1",
+    "example": "الـ complement لـ A هو كل اللي مش في A."
+  },
+  {
+    "term": "Venn diagram",
+    "arabic": "شكل فن",
+    "pronunciation": "VEN DY-uh-gram",
+    "level": "Prep1-Sec1",
+    "example": "ارسم Venn diagram للـ sets."
+  },
+  {
+    "term": "cardinality",
+    "arabic": "عدد عناصر المجموعة",
+    "pronunciation": "kar-di-NAL-i-tee",
+    "level": "Prep1-Sec1",
+    "example": "الـ n of A equals 3."
+  },
+  {
+    "term": "set difference",
+    "arabic": "الفرق بين مجموعتين",
+    "pronunciation": "SET DIF-rens",
+    "level": "Prep1-Sec1",
+    "example": "الـ A minus B فيها عناصر A بس."
+  },
+  {
+    "term": "Cartesian product",
+    "arabic": "الضرب الديكارتي",
+    "pronunciation": "kar-TEE-zhun PROD-ukt",
+    "level": "Sec1",
+    "example": "الـ A times B هي كل الأزواج."
+  },
+  {
+    "term": "relation",
+    "arabic": "علاقة",
+    "pronunciation": "rih-LAY-shun",
+    "level": "Sec1",
+    "example": "الـ relation من A إلى B."
+  },
+  {
+    "term": "vector",
+    "arabic": "متجه",
+    "pronunciation": "VEK-ter",
+    "level": "Sec2-Sec3",
+    "example": "الـ velocity هو vector."
+  },
+  {
+    "term": "scalar",
+    "arabic": "كمية قياسية",
+    "pronunciation": "SKAY-ler",
+    "level": "Sec2-Sec3",
+    "example": "الـ speed هو scalar."
+  },
+  {
+    "term": "magnitude of a vector",
+    "arabic": "طول المتجه",
+    "pronunciation": "MAG-ni-tood",
+    "level": "Sec2-Sec3",
+    "example": "الـ magnitude لـ (3, 4) هو 5."
+  },
+  {
+    "term": "unit vector",
+    "arabic": "متجه الوحدة",
+    "pronunciation": "YOO-nit VEK-ter",
+    "level": "Sec2-Sec3",
+    "example": "الـ unit vector له length 1."
+  },
+  {
+    "term": "dot product",
+    "arabic": "الضرب القياسي",
+    "pronunciation": "DOT PROD-ukt",
+    "level": "Sec3",
+    "example": "الـ dot product بيدي scalar."
+  },
+  {
+    "term": "cross product",
+    "arabic": "الضرب الاتجاهي",
+    "pronunciation": "KROSS PROD-ukt",
+    "level": "Sec3",
+    "example": "الـ cross product بيدي vector."
+  },
+  {
+    "term": "position vector",
+    "arabic": "متجه الموضع",
+    "pronunciation": "puh-ZISH-un VEK-ter",
+    "level": "Sec2-Sec3",
+    "example": "الـ position vector للنقطة (2, 3)."
+  },
+  {
+    "term": "matrix",
+    "arabic": "مصفوفة",
+    "pronunciation": "MAY-triks",
+    "level": "Sec2-Sec3",
+    "example": "الـ matrix دي 2 by 2."
+  },
+  {
+    "term": "determinant",
+    "arabic": "محدد المصفوفة",
+    "pronunciation": "dih-TUR-mi-nunt",
+    "level": "Sec2-Sec3",
+    "example": "احسب الـ determinant لـ matrix 2 by 2."
+  },
+  {
+    "term": "identity matrix",
+    "arabic": "مصفوفة الوحدة",
+    "pronunciation": "eye-DEN-ti-tee MAY-triks",
+    "level": "Sec2-Sec3",
+    "example": "الـ identity matrix زي الرقم 1."
+  },
+  {
+    "term": "inverse matrix",
+    "arabic": "معكوس المصفوفة",
+    "pronunciation": "IN-vurs MAY-triks",
+    "level": "Sec2-Sec3",
+    "example": "لو determinant equals 0 مفيش inverse."
+  },
+  {
+    "term": "matrix multiplication",
+    "arabic": "ضرب المصفوفات",
+    "pronunciation": "MAY-triks mul-ti-pli-KAY-shun",
+    "level": "Sec2-Sec3",
+    "example": "ترتيب الـ matrix multiplication مهم."
+  },
+  {
+    "term": "transpose",
+    "arabic": "منقول المصفوفة",
+    "pronunciation": "trans-POHZ",
+    "level": "Sec2-Sec3",
+    "example": "الـ transpose بيبدل الصفوف بالأعمدة."
+  },
+  {
+    "term": "complex number",
+    "arabic": "عدد مركب",
+    "pronunciation": "KOM-pleks NUM-ber",
+    "level": "Sec2-Sec3",
+    "example": "الـ 3 + 2i هو complex number."
+  },
+  {
+    "term": "imaginary unit",
+    "arabic": "الوحدة التخيلية",
+    "pronunciation": "ih-MAJ-i-nair-ee YOO-nit",
+    "level": "Sec2-Sec3",
+    "example": "الـ i squared equals minus 1."
+  },
+  {
+    "term": "real part",
+    "arabic": "الجزء الحقيقي",
+    "pronunciation": "REEL PART",
+    "level": "Sec2-Sec3",
+    "example": "الـ real part لـ 3 + 2i هو 3."
+  },
+  {
+    "term": "imaginary part",
+    "arabic": "الجزء التخيلي",
+    "pronunciation": "ih-MAJ-i-nair-ee PART",
+    "level": "Sec2-Sec3",
+    "example": "الـ imaginary part لـ 3 + 2i هو 2."
+  },
+  {
+    "term": "conjugate",
+    "arabic": "مرافق العدد المركب",
+    "pronunciation": "KON-juh-git",
+    "level": "Sec2-Sec3",
+    "example": "الـ conjugate لـ 3 + 2i هو 3 - 2i."
+  },
+  {
+    "term": "modulus",
+    "arabic": "القيمة المطلقة للعدد المركب (المقياس)",
+    "pronunciation": "MOD-yuh-lus",
+    "level": "Sec2-Sec3",
+    "example": "الـ modulus لـ 3 + 4i هو 5."
+  },
+  {
+    "term": "limit",
+    "arabic": "النهاية",
+    "pronunciation": "LIM-it",
+    "level": "Sec2-Sec3",
+    "example": "الـ limit لـ 1 over x لما x بتكبر هو 0."
+  },
+  {
+    "term": "derivative",
+    "arabic": "المشتقة",
+    "pronunciation": "dih-RIV-uh-tiv",
+    "level": "Sec3",
+    "example": "الـ derivative لـ x squared هو 2x."
+  },
+  {
+    "term": "differentiate",
+    "arabic": "يشتق",
+    "pronunciation": "dif-uh-REN-shee-ayt",
+    "level": "Sec3",
+    "example": "اعمل differentiate للـ x cubed."
+  },
+  {
+    "term": "integral",
+    "arabic": "التكامل",
+    "pronunciation": "IN-tuh-grul",
+    "level": "Sec3",
+    "example": "الـ integral لـ 2x هو x squared plus c."
+  },
+  {
+    "term": "integrate",
+    "arabic": "يكامل",
+    "pronunciation": "IN-tuh-grayt",
+    "level": "Sec3",
+    "example": "اعمل integrate للـ 2x."
+  },
+  {
+    "term": "definite integral",
+    "arabic": "تكامل محدد",
+    "pronunciation": "DEF-i-nit IN-tuh-grul",
+    "level": "Sec3",
+    "example": "الـ definite integral من 0 to 1."
+  },
+  {
+    "term": "indefinite integral",
+    "arabic": "تكامل غير محدد",
+    "pronunciation": "in-DEF-i-nit IN-tuh-grul",
+    "level": "Sec3",
+    "example": "بنضيف plus c."
+  },
+  {
+    "term": "chain rule",
+    "arabic": "قاعدة السلسلة",
+    "pronunciation": "CHAYN ROOL",
+    "level": "Sec3",
+    "example": "نستخدم chain rule مع composite function."
+  },
+  {
+    "term": "product rule",
+    "arabic": "قاعدة الضرب",
+    "pronunciation": "PROD-ukt ROOL",
+    "level": "Sec3",
+    "example": "نستخدم product rule للضرب."
+  },
+  {
+    "term": "quotient rule",
+    "arabic": "قاعدة القسمة",
+    "pronunciation": "KWOH-shunt ROOL",
+    "level": "Sec3",
+    "example": "نستخدم quotient rule للقسمة."
+  },
+  {
+    "term": "stationary point",
+    "arabic": "نقطة سكون",
+    "pronunciation": "STAY-shuh-nair-ee POINT",
+    "level": "Sec3",
+    "example": "نحدد stationary points."
+  },
+  {
+    "term": "local maximum",
+    "arabic": "قيمة عظمى محلية",
+    "pronunciation": "LOH-kul MAK-si-mum",
+    "level": "Sec3",
+    "example": "الـ local maximum هو أعلى نقطة حواليها."
+  },
+  {
+    "term": "local minimum",
+    "arabic": "قيمة صغرى محلية",
+    "pronunciation": "LOH-kul MIN-i-mum",
+    "level": "Sec3",
+    "example": "الـ local minimum هو أقل نقطة حواليها."
+  },
+  {
+    "term": "point of inflection",
+    "arabic": "نقطة انقلاب",
+    "pronunciation": "in-FLEK-shun POINT",
+    "level": "Sec3",
+    "example": "عند الـ point of inflection الـ concavity بتتغير."
+  },
+  {
+    "term": "axiom",
+    "arabic": "مسلمة",
+    "pronunciation": "AK-see-um",
+    "level": "Prep3-Sec3",
+    "example": "الـ axiom بنبدأ منه."
+  },
+  {
+    "term": "theorem",
+    "arabic": "نظرية",
+    "pronunciation": "THEER-um",
+    "level": "Prep2-Sec3",
+    "example": "الـ Pythagorean theorem هي theorem."
+  },
+  {
+    "term": "proof",
+    "arabic": "برهان",
+    "pronunciation": "PROOF",
+    "level": "Prep2-Sec3",
+    "example": "اكتب proof للـ theorem."
+  },
+  {
+    "term": "converse",
+    "arabic": "عكس النظرية",
+    "pronunciation": "KON-vurs",
+    "level": "Prep3-Sec2",
+    "example": "الـ converse مش دايما true."
+  },
+  {
+    "term": "counterexample",
+    "arabic": "مثال مضاد",
+    "pronunciation": "KOWN-ter-ig-zam-pul",
+    "level": "Prep3-Sec2",
+    "example": "الـ 2 هو counterexample لـ every prime is odd."
+  },
+  {
+    "term": "hypothesis",
+    "arabic": "معطيات",
+    "pronunciation": "hy-POTH-uh-sis",
+    "level": "Prep3-Sec3",
+    "example": "الـ hypothesis هو المعطيات."
+  },
+  {
+    "term": "conclusion",
+    "arabic": "المطلوب إثباته",
+    "pronunciation": "kun-KLOO-zhun",
+    "level": "Prep3-Sec3",
+    "example": "الـ conclusion هو المطلوب."
+  },
+  {
+    "term": "if and only if",
+    "arabic": "إذا وفقط إذا",
+    "pronunciation": "IF and OHN-lee IF",
+    "level": "Sec1",
+    "example": "الـ x squared equals 4 if and only if x is 2 or minus 2."
+  },
+  {
+    "term": "proof by contradiction",
+    "arabic": "البرهان بالتناقض",
+    "pronunciation": "PROOF by kon-truh-DIK-shun",
+    "level": "Sec2-Sec3",
+    "example": "بنثبت بالـ proof by contradiction."
+  },
+  {
+    "term": "mathematical induction",
+    "arabic": "الاستقراء الرياضي",
+    "pronunciation": "in-DUK-shun",
+    "level": "Sec3",
+    "example": "نثبت بالـ mathematical induction."
+  },
+  {
+    "term": "critical point",
+    "arabic": "نقطة حرجة",
+    "pronunciation": "KRIT-i-kul POINT",
+    "level": "Sec3",
+    "example": "الـ critical point ممكن يبقى stationary point أو نقطة مفيهاش derivative."
+  },
+  {
+    "term": "principal square root of a negative number",
+    "arabic": "الجذر التربيعي الرئيسي لعدد سالب",
+    "pronunciation": "PRIN-suh-pul SKWAIR ROOT",
+    "level": "Sec2-Sec3",
+    "example": "الـ square root of minus 9 principal هو 3i."
+  },
+  {
+    "term": "frequency density",
+    "arabic": "كثافة التكرار",
+    "pronunciation": "FREE-kwen-see DEN-si-tee",
+    "level": "Sec1-Sec2",
+    "example": "الـ frequency density بنحسبه بالـ frequency divided by class width."
+  },
+  {
+    "term": "five-number summary",
+    "arabic": "ملخص الأرقام الخمسة",
+    "pronunciation": "FYV NUM-ber SUM-uh-ree",
+    "level": "Prep3-Sec2",
+    "example": "الـ five-number summary بتتعمل منها الـ box plot."
+  }
+]
